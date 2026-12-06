@@ -102,6 +102,12 @@ export default function DatenschutzPage() {
               </a>
               .
             </p>
+            <p className="leading-relaxed mt-3">
+              Zur anonymen Reichweitenmessung nutzen wir Vercel Web Analytics. Dabei werden
+              keine Cookies gesetzt und keine personenbezogenen Profile erstellt; erfasst werden
+              nur aggregierte Seitenaufrufe. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO
+              (berechtigtes Interesse an der Optimierung unseres Angebots).
+            </p>
           </section>
 
           <section>

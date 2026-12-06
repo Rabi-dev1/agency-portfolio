@@ -6,6 +6,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import ChatWidget from "@/components/ChatWidget";
+import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -158,6 +159,7 @@ fbq('track', 'PageView');`,
         <WhatsAppButton />
         {/* KI-Chat-Widget – unten rechts */}
         <ChatWidget />
+        <Analytics />
 
         {/* ── GA4 ── */}
         {GA4_ID && (
