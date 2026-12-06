@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/datenschutz" },
   title: "Datenschutzerklärung – Teutopilot",
   description: "Datenschutzerklärung gemäß DSGVO für teutopilot.de",
 };
@@ -30,8 +31,9 @@ export default function DatenschutzPage() {
             <h2 className="text-xl font-bold text-slate-900 mb-3">2. Erhebung und Verarbeitung personenbezogener Daten</h2>
             <p className="leading-relaxed">
               Personenbezogene Daten werden auf dieser Website nur im technisch notwendigen Umfang
-              erhoben. In keinem Fall werden die erhobenen Daten verkauft oder aus anderen Gründen
-              an Dritte weitergegeben.
+              erhoben. In keinem Fall werden die erhobenen Daten verkauft. Eine Weitergabe an Dienstleister
+              (Hosting, E-Mail-Versand, KI-Assistent) erfolgt nur, soweit dies zur Bereitstellung
+              der Website erforderlich ist; Einzelheiten finden Sie in den folgenden Abschnitten.
             </p>
           </section>
 
@@ -52,8 +54,9 @@ export default function DatenschutzPage() {
             <p className="leading-relaxed">
               Wenn Sie uns per Kontaktformular Anfragen zukommen lassen, werden Ihre Angaben aus dem
               Anfrageformular inklusive der von Ihnen dort angegebenen Kontaktdaten zwecks Bearbeitung
-              der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert. Diese Daten geben
-              wir nicht ohne Ihre Einwilligung weiter. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO
+              der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert. Der Versand der Anfrage an uns erfolgt per E-Mail über einen
+              E-Mail-Dienstleister (Google Gmail, Google Ireland Ltd.). Darüber hinaus geben wir diese Daten
+              nicht ohne Ihre Einwilligung weiter. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO
               (Vertragsanbahnung) bzw. Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse).
             </p>
           </section>
@@ -111,7 +114,30 @@ export default function DatenschutzPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-bold text-slate-900 mb-3">8. Aktualität dieser Datenschutzerklärung</h2>
+            <h2 className="text-xl font-bold text-slate-900 mb-3">8. KI-Assistent „Pilo“ (Chat)</h2>
+            <p className="leading-relaxed">
+              Auf dieser Website können Sie mit unserem KI-Assistenten „Pilo“ chatten. Wenn Sie eine
+              Nachricht senden, wird der Chatverlauf zur Beantwortung an die OpenAI, L.L.C. (USA)
+              übermittelt und dort verarbeitet. Bitte geben Sie im Chat keine sensiblen
+              personenbezogenen Daten ein. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO
+              (berechtigtes Interesse an einer schnellen Beantwortung von Anfragen) bzw. Art. 6 Abs. 1
+              lit. b DSGVO. Die Übermittlung in die USA erfolgt auf Grundlage von
+              EU-Standardvertragsklauseln bzw. des EU-US Data Privacy Framework.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-xl font-bold text-slate-900 mb-3">9. WhatsApp-Kontakt</h2>
+            <p className="leading-relaxed">
+              Wenn Sie uns über den WhatsApp-Link kontaktieren, öffnet sich die App bzw. Website von
+              WhatsApp (Meta). Ab diesem Zeitpunkt gelten die Datenschutzbestimmungen von WhatsApp.
+              Wir verarbeiten Ihre Nachricht und Telefonnummer ausschließlich zur Beantwortung Ihrer
+              Anfrage (Art. 6 Abs. 1 lit. b bzw. f DSGVO).
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-xl font-bold text-slate-900 mb-3">10. Aktualität dieser Datenschutzerklärung</h2>
             <p className="leading-relaxed">
               Wir behalten uns vor, diese Datenschutzerklärung gelegentlich anzupassen, damit sie
               stets den aktuellen rechtlichen Anforderungen entspricht oder um Änderungen unserer

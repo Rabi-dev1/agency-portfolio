@@ -6,9 +6,12 @@ export const metadata: Metadata = {
   title: "KI-Chatbot & WhatsApp-Automatisierung Bielefeld | Teutopilot",
   description:
     "KI-Chatbots und WhatsApp-Marketing für Fahrschulen, Handwerker und lokale Unternehmen in Bielefeld & OWL. 24/7 automatisch Kunden gewinnen – Einrichtung in 48h.",
-  keywords:
-    "KI-Chatbot Bielefeld, WhatsApp Bot OWL, Chatbot Ostwestfalen, WhatsApp Marketing Bielefeld, Automatisierung lokale Unternehmen",
+  alternates: { canonical: "/" },
   openGraph: {
+    url: "/",
+    siteName: "Teutopilot",
+    locale: "de_DE",
+    type: "website",
     title: "KI-Chatbot & WhatsApp-Automatisierung Bielefeld | Teutopilot",
     description:
       "KI-Chatbots und WhatsApp-Marketing für Fahrschulen, Handwerker und lokale Unternehmen in Bielefeld & OWL. 24/7 automatisch Kunden gewinnen.",
@@ -25,9 +28,9 @@ const WhatsAppIcon = ({ className = "w-5 h-5" }: { className?: string }) => (
 
 const stats = [
   { value: "24/7", label: "Automatisch erreichbar" },
-  { value: ">90%", label: "WhatsApp-Öffnungsrate" },
+  { value: ">90%", label: "WhatsApp-Öffnungsrate (Branchenwert)" },
   { value: "48h", label: "Bis zur Einsatzbereitschaft" },
-  { value: "100%", label: "DSGVO-konform" },
+  { value: "DSGVO", label: "Konform eingerichtet" },
 ];
 
 const painPoints = [
@@ -276,7 +279,7 @@ export default function Home() {
                 Per WhatsApp schreiben
               </a>
             </div>
-            <p className="text-slate-500 text-xs mt-5 animate-fade-up-delay-3">
+            <p className="text-slate-400 text-xs mt-5 animate-fade-up-delay-3">
               ✓ Kostenlos & unverbindlich &nbsp;·&nbsp; ✓ Persönlicher Ansprechpartner in OWL &nbsp;·&nbsp; ✓ DSGVO-konform
             </p>
           </div>
@@ -325,10 +328,6 @@ export default function Home() {
               <div className="absolute -bottom-5 -right-2 sm:-right-6 bg-slate-800 rounded-2xl px-5 py-3 border border-slate-700 shadow-xl animate-fade-up-delay-4">
                 <p className="text-green-400 font-bold text-base leading-tight">Termin gebucht ✓</p>
                 <p className="text-slate-400 text-xs">Um 23:48 Uhr – vollautomatisch</p>
-              </div>
-              <div className="hidden sm:block absolute -top-5 -left-6 bg-slate-800 rounded-2xl px-4 py-2.5 border border-slate-700 shadow-xl">
-                <p className="text-blue-400 font-bold text-sm">Bielefeld & OWL</p>
-                <p className="text-slate-400 text-xs">Ihr lokaler Partner</p>
               </div>
             </div>
           </div>
@@ -499,7 +498,7 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <p className="text-center text-slate-400 text-sm mt-8">
+          <p className="text-center text-slate-500 text-sm mt-8">
             Weitere Referenzen & Details im persönlichen Gespräch.
           </p>
         </div>
@@ -542,7 +541,7 @@ export default function Home() {
                 <h3 className="text-lg font-bold text-slate-900 mb-2">{title}</h3>
                 <p className="text-slate-500 text-sm leading-relaxed flex-1">{desc}</p>
                 <div className="mt-5 pt-5 border-t border-slate-100">
-                  <Link href="/services" className="text-blue-700 text-sm font-semibold hover:text-blue-900 transition-colors">
+                  <Link href="/services" className="inline-block py-2 text-blue-700 text-sm font-semibold hover:text-blue-900 transition-colors">
                     Details & Angebot →
                   </Link>
                 </div>

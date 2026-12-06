@@ -59,6 +59,7 @@ export default function Navigation() {
           className="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100"
           onClick={() => setOpen(!open)}
           aria-label="Menü"
+          aria-expanded={open}
         >
           <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             {open ? (

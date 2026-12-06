@@ -59,7 +59,7 @@ export default function ContactForm() {
         </p>
         <button
           onClick={() => setStatus("idle")}
-          className="mt-6 text-sm text-slate-400 hover:text-slate-600 transition-colors"
+          className="mt-6 text-sm text-slate-500 hover:text-slate-700 transition-colors"
         >
           Neue Nachricht senden
         </button>
@@ -190,7 +190,7 @@ export default function ContactForm() {
         )}
       </button>
 
-      <p className="text-xs text-slate-400 text-center">
+      <p className="text-xs text-slate-500 text-center">
         Mit dem Absenden stimmen Sie unserer{" "}
         <a href="/datenschutz" className="underline hover:text-slate-600">Datenschutzerklärung</a> zu.
       </p>

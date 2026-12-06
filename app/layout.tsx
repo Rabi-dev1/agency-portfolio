@@ -24,6 +24,7 @@ export const metadata: Metadata = {
   icons: {
     icon: "/logo.png",
   },
+  twitter: { card: "summary_large_image" },
   openGraph: {
     title: "Teutopilot – KI-Chatbot & WhatsApp-Automatisierung Bielefeld",
     description:
@@ -32,14 +33,6 @@ export const metadata: Metadata = {
     siteName: "Teutopilot",
     locale: "de_DE",
     type: "website",
-    images: [
-      {
-        url: "/logo.png",
-        width: 800,
-        height: 800,
-        alt: "Teutopilot Logo",
-      },
-    ],
   },
 };
 
@@ -78,9 +71,9 @@ const localBusinessSchema = {
   priceRange: "€€",
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
-    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-    opens: "09:00",
-    closes: "18:00",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    opens: "08:00",
+    closes: "20:00",
   },
   sameAs: ["https://wa.me/4917687910568"],
 };

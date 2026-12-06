@@ -133,6 +133,25 @@ EN → "Perfect, let's chat for 15 minutes – I'll show you exactly what's poss
 
 DATENSCHUTZ: https://teutopilot.de/datenschutz`;
 
+// ── Missbrauchsschutz: einfaches In-Memory-Limit pro IP (pro Serverinstanz) ──
+const WINDOW_MS = 10 * 60 * 1000;
+const MAX_REQUESTS = 30;
+const hits = new Map<string, { count: number; start: number }>();
+
+function rateLimited(ip: string): boolean {
+  const now = Date.now();
+  const entry = hits.get(ip);
+  if (!entry || now - entry.start > WINDOW_MS) {
+    hits.set(ip, { count: 1, start: now });
+    if (hits.size > 5000) {
+      for (const [k, v] of hits) if (now - v.start > WINDOW_MS) hits.delete(k);
+    }
+    return false;
+  }
+  entry.count += 1;
+  return entry.count > MAX_REQUESTS;
+}
+
 export async function POST(req: NextRequest) {
   try {
     if (!process.env.OPENAI_API_KEY) {
@@ -145,7 +164,40 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const { messages } = await req.json();
+    const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
+    if (rateLimited(ip)) {
+      return NextResponse.json(
+        {
+          reply:
+            "Gerade ist viel los – bitte versuch es in ein paar Minuten nochmal oder schreib uns direkt auf WhatsApp: https://wa.me/4917687910568 🙏",
+        },
+        { status: 429 }
+      );
+    }
+
+    const body = await req.json();
+    if (!Array.isArray(body?.messages)) {
+      return NextResponse.json({ error: "Ungueltige Anfrage." }, { status: 400 });
+    }
+
+    // Nur user/assistant zulassen (kein eingeschleuster "system"-Prompt), Laenge begrenzen
+    const safeMessages = body.messages
+      .filter(
+        (m: unknown): m is { role: "user" | "assistant"; content: string } =>
+          typeof m === "object" &&
+          m !== null &&
+          ((m as { role?: unknown }).role === "user" || (m as { role?: unknown }).role === "assistant") &&
+          typeof (m as { content?: unknown }).content === "string"
+      )
+      .slice(-12)
+      .map((m: { role: "user" | "assistant"; content: string }) => ({
+        role: m.role,
+        content: m.content.slice(0, 1000),
+      }));
+
+    if (safeMessages.length === 0) {
+      return NextResponse.json({ error: "Ungueltige Anfrage." }, { status: 400 });
+    }
 
     const client = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
 
@@ -153,15 +205,7 @@ export async function POST(req: NextRequest) {
       model: "gpt-4o-mini",
       max_tokens: 400,
       temperature: 0.7,
-      messages: [
-        { role: "system", content: SYSTEM_PROMPT },
-        ...messages
-          .slice(-12)
-          .map((m: { role: string; content: string }) => ({
-            role: m.role as "user" | "assistant",
-            content: m.content,
-          })),
-      ],
+      messages: [{ role: "system", content: SYSTEM_PROMPT }, ...safeMessages],
     });
 
     const reply = response.choices[0]?.message?.content;

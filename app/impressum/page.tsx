@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/impressum" },
   title: "Impressum – Teutopilot",
-  description: "Impressum und Anbieterkennzeichnung gemäß § 5 TMG für Teutopilot, Gharbi Mshko, Bielefeld.",
+  description: "Impressum und Anbieterkennzeichnung gemäß § 5 DDG für Teutopilot, Gharbi Mshko, Bielefeld.",
 };
 
 export default function ImpressumPage() {
@@ -10,7 +11,7 @@ export default function ImpressumPage() {
     <main className="py-20 px-6 bg-white">
       <div className="max-w-3xl mx-auto">
         <h1 className="text-4xl font-extrabold text-slate-900 mb-2">Impressum</h1>
-        <p className="text-slate-500 mb-10">Angaben gemäß § 5 TMG</p>
+        <p className="text-slate-500 mb-10">Angaben gemäß § 5 DDG</p>
 
         <div className="space-y-10 text-slate-700">
           <section>
@@ -44,7 +45,7 @@ export default function ImpressumPage() {
 
           <section>
             <h2 className="text-xl font-bold text-slate-900 mb-3">
-              Verantwortlich für den Inhalt gemäß § 55 Abs. 2 RStV
+              Verantwortlich für den Inhalt gemäß § 18 Abs. 2 MStV
             </h2>
             <address className="not-italic leading-relaxed">
               Gharbi Mshko<br />
@@ -59,7 +60,7 @@ export default function ImpressumPage() {
             <p className="leading-relaxed mb-4">
               Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit,
               Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen.
-              Als Diensteanbieter sind wir gemäß § 7 Abs. 1 TMG für eigene Inhalte auf diesen Seiten
+              Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten
               nach den allgemeinen Gesetzen verantwortlich.
             </p>
             <h3 className="font-semibold text-slate-800 mb-2">Haftung für Links</h3>

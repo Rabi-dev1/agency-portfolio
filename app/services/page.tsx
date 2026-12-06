@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/services" },
   title: "Leistungen & Pakete – KI-Chatbot & SEO-Website Bielefeld | Teutopilot",
   description:
     "KI-Chatbots, professionelle SEO-Websites und WhatsApp-Marketing für lokale Unternehmen in Bielefeld & OWL. Individuelles Angebot auf Anfrage.",
@@ -211,7 +212,7 @@ export default function ServicesPage() {
 
                   {/* Price + CTA */}
                   <div className={`rounded-xl p-4 mb-5 ${highlight ? "bg-blue-50 border border-blue-100" : "bg-slate-50 border border-slate-100"}`}>
-                    <p className="text-xs font-semibold text-slate-400 uppercase tracking-widest mb-1">Investition</p>
+                    <p className="text-xs font-semibold text-slate-500 uppercase tracking-widest mb-1">Investition</p>
                     <p className={`text-xl font-extrabold ${highlight ? "text-blue-700" : "text-slate-900"}`}>
                       Preis auf Anfrage
                     </p>
@@ -238,7 +239,7 @@ export default function ServicesPage() {
             ))}
           </div>
 
-          <p className="text-center text-slate-400 text-sm mt-10">
+          <p className="text-center text-slate-500 text-sm mt-10">
             💬 Nicht sicher, welches Paket passt? Unser Chatbot <strong className="text-slate-600">Pilo</strong> hilft direkt unten rechts – oder schreiben Sie uns auf{" "}
             <a href="https://wa.me/4917687910568" target="_blank" rel="noopener noreferrer" className="text-[#25D366] font-medium hover:underline">WhatsApp</a>.
           </p>
@@ -266,7 +267,7 @@ export default function ServicesPage() {
                   <p className="text-blue-700 font-semibold mb-4">{subtitle}</p>
                   <p className="text-slate-600 leading-relaxed mb-6">{desc}</p>
                   <div className="bg-slate-50 rounded-xl p-4 border border-slate-100 mb-6">
-                    <p className="text-xs font-semibold text-slate-400 uppercase tracking-widest mb-1">Investition</p>
+                    <p className="text-xs font-semibold text-slate-500 uppercase tracking-widest mb-1">Investition</p>
                     <p className="text-xl font-extrabold text-slate-900">Auf Anfrage</p>
                     <p className="text-slate-500 text-xs mt-1">Individuelles Angebot nach kurzem Gespräch</p>
                   </div>

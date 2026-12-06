@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contact" },
   title: "Kontakt – Teutopilot Bielefeld",
   description:
     "Kontaktieren Sie Teutopilot für KI-Chatbots, WhatsApp-Marketing und Prozessautomatisierung in Bielefeld & OWL. Kostenloses Erstgespräch – wir melden uns innerhalb von 24 Stunden.",
@@ -72,7 +73,7 @@ export default function ContactPage() {
                     {icon}
                   </div>
                   <div>
-                    <p className="text-xs text-slate-400 uppercase tracking-wider font-semibold mb-0.5">{label}</p>
+                    <p className="text-xs text-slate-500 uppercase tracking-wider font-semibold mb-0.5">{label}</p>
                     <a
                       href={href}
                       target={href.startsWith("http") ? "_blank" : undefined}
