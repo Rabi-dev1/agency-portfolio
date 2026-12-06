@@ -50,7 +50,8 @@ const localBusinessSchema = {
   description:
     "KI-Chatbots, WhatsApp-Marketing und Prozessautomatisierung für lokale Unternehmen in Bielefeld und OWL.",
   url: "https://www.kundenpilot.site",
-  email: "KundenPilot@gmail.com",
+  email: "Kundenpilott@gmail.com",
+  telephone: "+4917687910568",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Büsumerstraße 31",

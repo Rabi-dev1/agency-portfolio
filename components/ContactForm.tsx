@@ -12,6 +12,7 @@ export default function ContactForm() {
     email: "",
     subject: "",
     message: "",
+    website: "", // Honeypot – bleibt bei echten Nutzern leer
   });
 
   const handleChange = (
@@ -34,7 +35,7 @@ export default function ContactForm() {
       if (!res.ok) throw new Error("Server error");
 
       setStatus("success");
-      setForm({ name: "", company: "", email: "", subject: "", message: "" });
+      setForm({ name: "", company: "", email: "", subject: "", message: "", website: "" });
     } catch {
       setStatus("error");
     }
@@ -68,6 +69,17 @@ export default function ContactForm() {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-5">
+      {/* Honeypot gegen Spam-Bots – für Menschen unsichtbar */}
+      <input
+        type="text"
+        name="website"
+        value={form.website}
+        onChange={handleChange}
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        className="absolute -left-[9999px] h-0 w-0 opacity-0"
+      />
       <div className="grid sm:grid-cols-2 gap-5">
         <div>
           <label className="block text-sm font-medium text-slate-700 mb-1.5" htmlFor="name">
@@ -155,7 +167,7 @@ export default function ContactForm() {
 
       {status === "error" && (
         <div className="bg-red-50 border border-red-200 text-red-700 text-sm rounded-xl px-4 py-3">
-          Fehler beim Senden. Bitte versuche es erneut oder schreib uns direkt auf{" "}
+          Fehler beim Senden. Bitte versuchen Sie es erneut oder schreiben Sie uns direkt auf{" "}
           <a href="https://wa.me/4917687910568" className="underline font-medium">WhatsApp</a>.
         </div>
       )}

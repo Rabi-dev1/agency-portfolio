@@ -68,8 +68,8 @@ export default function Footer() {
               </svg>
               WhatsApp
             </a>
-            <a href="mailto:KundenPilot@gmail.com" className="hover:text-white transition-colors block">
-              KundenPilot@gmail.com
+            <a href="mailto:Kundenpilott@gmail.com" className="hover:text-white transition-colors block">
+              Kundenpilott@gmail.com
             </a>
           </div>
           <ul className="space-y-2 text-sm">

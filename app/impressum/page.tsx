@@ -35,8 +35,8 @@ export default function ImpressumPage() {
               </p>
               <p>
                 <strong>E-Mail:</strong>{" "}
-                <a href="mailto:KundenPilot@gmail.com" className="text-blue-700 hover:underline">
-                  KundenPilot@gmail.com
+                <a href="mailto:Kundenpilott@gmail.com" className="text-blue-700 hover:underline">
+                  Kundenpilott@gmail.com
                 </a>
               </p>
             </div>
