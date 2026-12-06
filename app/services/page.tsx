@@ -22,7 +22,7 @@ const packages = [
       "SEO-Optimierung für lokale Suche",
       "Mobile-first & schnell ladend",
       "Kontaktformular & WhatsApp-Button",
-      "DSGVO-konform (Impressum, Datenschutz)",
+      "Impressum & Datenschutzerklärung inklusive",
       "Hosting & Domain auf Wunsch",
     ],
     highlight: false,
@@ -47,7 +47,7 @@ const packages = [
       "Lead-Qualifizierung & Terminbuchung",
       "Übergabe an echten Menschen möglich",
       "Mehrsprachig konfigurierbar",
-      "Einrichtung meist in 48 Stunden",
+      "Einrichtung meist in wenigen Tagen",
     ],
     highlight: false,
     badge: null,
@@ -71,7 +71,7 @@ const packages = [
       "WhatsApp-Marketing & Automatisierung",
       "Lead-Qualifizierung & Terminbuchung",
       "Persönliche Betreuung & Support",
-      "Alles DSGVO-konform aus einer Hand",
+      "Alles aus einer Hand, DSGVO-konform eingerichtet",
     ],
     highlight: true,
     badge: "Empfohlen",
@@ -90,14 +90,14 @@ const additionalServices = [
     number: "04",
     title: "WhatsApp-Marketing",
     subtitle: "Direktkanal zu Ihren Kunden mit >90% Öffnungsrate",
-    desc: "WhatsApp hat eine Öffnungsrate von über 90 % – E-Mail liegt bei ~20 %. Wir nutzen diesen Kanal für gezielte Kampagnen, automatisierte Nachfass-Nachrichten und persönlichen Kundensupport. Alles DSGVO-konform über die offizielle WhatsApp Business API.",
+    desc: "WhatsApp-Nachrichten werden laut Branchenangaben deutlich häufiger gelesen als E-Mails (Öffnungsraten von über 90 % gegenüber etwa 20 %). Wir nutzen diesen Kanal für gezielte Kampagnen, automatisierte Nachfass-Nachrichten und persönlichen Kundensupport. Alles DSGVO-konform über die offizielle WhatsApp Business API.",
     features: [
       "Broadcast-Kampagnen an Opt-in-Listen",
       "Automatisierte Follow-up-Sequenzen",
       "Kundensupport via WhatsApp Business API",
       "Personalisierte Nachrichten & Erinnerungen",
       "Analytics und Öffnungsraten-Tracking",
-      "DSGVO-konforme Implementierung",
+      "DSGVO-konform eingerichtet",
     ],
     targets: ["Fahrschulen", "Einzelhandel", "Dienstleister", "Coaches & Berater", "Gastronomie"],
     accent: "bg-green-700",
@@ -125,15 +125,15 @@ const additionalServices = [
 const faq = [
   {
     q: "Wie lange dauert die Einrichtung?",
-    a: "Eine Standard-Website ist in der Regel in 5–7 Werktagen fertig. Ein Chatbot ist meist innerhalb von 48 Stunden nach Freigabe der Inhalte einsatzbereit. Das Komplett-Paket planen wir gemeinsam.",
+    a: "Eine Standard-Website ist in der Regel in 5–7 Werktagen fertig. Ein Chatbot ist meist innerhalb weniger Tage nach Freigabe der Inhalte einsatzbereit. Das Komplett-Paket planen wir gemeinsam.",
   },
   {
     q: "Warum gibt es keine festen Preise?",
     a: "Weil jedes Unternehmen andere Anforderungen hat. Ein Chatbot für eine 2-Personen-Fahrschule ist anders als einer für ein 20-köpfiges Handwerksunternehmen. Im kurzen Erstgespräch sagen wir Ihnen genau, was Sinn macht – und was es kostet.",
   },
   {
-    q: "Ist das DSGVO-konform?",
-    a: "Ja. Alle Lösungen sind DSGVO-konform. WhatsApp-Lösungen laufen über die offizielle Business API, wir stellen einen AVV bereit.",
+    q: "Wie sieht es mit dem Datenschutz aus?",
+    a: "Wir richten alle Lösungen DSGVO-konform ein. WhatsApp-Lösungen laufen über die offizielle Business API, auf Wunsch stellen wir einen AVV bereit.",
   },
   {
     q: "Was passiert, wenn ein Kunde eine Frage stellt, die der Bot nicht beantworten kann?",
@@ -240,7 +240,7 @@ export default function ServicesPage() {
           </div>
 
           <p className="text-center text-slate-500 text-sm mt-10">
-            💬 Nicht sicher, welches Paket passt? Unser Chatbot <strong className="text-slate-600">Pilo</strong> hilft direkt unten rechts – oder schreiben Sie uns auf{" "}
+            Nicht sicher, welches Paket passt? Unser Chatbot <strong className="text-slate-600">Pilo</strong> hilft direkt unten rechts – oder schreiben Sie uns auf{" "}
             <a href="https://wa.me/4917687910568" target="_blank" rel="noopener noreferrer" className="text-[#25D366] font-medium hover:underline">WhatsApp</a>.
           </p>
         </div>

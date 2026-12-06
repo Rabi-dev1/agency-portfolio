@@ -49,7 +49,7 @@ export default function ContactForm() {
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
           </svg>
         </div>
-        <h3 className="text-xl font-bold text-slate-900 mb-2">Nachricht gesendet! ✅</h3>
+        <h3 className="text-xl font-bold text-slate-900 mb-2">Nachricht gesendet</h3>
         <p className="text-slate-500 text-sm leading-relaxed max-w-sm">
           Wir haben Ihre Anfrage erhalten und melden uns innerhalb von 24 Stunden.
           Am schnellsten erreichen Sie uns auch direkt auf{" "}
@@ -92,7 +92,7 @@ export default function ContactForm() {
             required
             value={form.name}
             onChange={handleChange}
-            placeholder="Max Mustermann"
+            placeholder="Vor- und Nachname"
             className="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-sm transition-shadow"
           />
         </div>
@@ -106,7 +106,7 @@ export default function ContactForm() {
             type="text"
             value={form.company}
             onChange={handleChange}
-            placeholder="Muster GmbH"
+            placeholder="z. B. Autohaus Meyer, Bielefeld"
             className="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-sm transition-shadow"
           />
         </div>
@@ -123,7 +123,7 @@ export default function ContactForm() {
           required
           value={form.email}
           onChange={handleChange}
-          placeholder="max@beispiel.de"
+          placeholder="name@ihre-firma.de"
           className="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-sm transition-shadow"
         />
       </div>
@@ -160,7 +160,7 @@ export default function ContactForm() {
           rows={5}
           value={form.message}
           onChange={handleChange}
-          placeholder="Beschreiben Sie kurz Ihr Anliegen..."
+          placeholder="Worum geht es? Zum Beispiel: Wir möchten Kundenanfragen per WhatsApp automatisch beantworten."
           className="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-sm resize-none transition-shadow"
         />
       </div>

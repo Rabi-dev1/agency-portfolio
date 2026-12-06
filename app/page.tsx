@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import Icon, { type IconName } from "@/components/Icons";
 
 export const metadata: Metadata = {
   title: "KI-Chatbot & WhatsApp-Automatisierung Bielefeld | Teutopilot",
   description:
-    "KI-Chatbots und WhatsApp-Marketing für Fahrschulen, Handwerker und lokale Unternehmen in Bielefeld & OWL. 24/7 automatisch Kunden gewinnen – Einrichtung in 48h.",
+    "KI-Chatbots und WhatsApp-Marketing für Fahrschulen, Handwerker und lokale Unternehmen in Bielefeld & OWL. Anfragen beantworten, Interessenten qualifizieren, Termine buchen – auf Website und WhatsApp.",
   alternates: { canonical: "/" },
   openGraph: {
     url: "/",
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "KI-Chatbot & WhatsApp-Automatisierung Bielefeld | Teutopilot",
     description:
-      "KI-Chatbots und WhatsApp-Marketing für Fahrschulen, Handwerker und lokale Unternehmen in Bielefeld & OWL. 24/7 automatisch Kunden gewinnen.",
+      "KI-Chatbots und WhatsApp-Marketing für Fahrschulen, Handwerker und lokale Unternehmen in Bielefeld & OWL. Anfragen beantworten und Termine buchen – auf Website und WhatsApp.",
   },
 };
 
@@ -27,58 +28,27 @@ const WhatsAppIcon = ({ className = "w-5 h-5" }: { className?: string }) => (
 );
 
 const stats = [
-  { value: "24/7", label: "Automatisch erreichbar" },
+  { value: "24/7", label: "Anfragen beantworten" },
   { value: ">90%", label: "WhatsApp-Öffnungsrate (Branchenwert)" },
-  { value: "48h", label: "Bis zur Einsatzbereitschaft" },
-  { value: "DSGVO", label: "Konform eingerichtet" },
+  { value: "Wenige Tage", label: "Bis zum Start" },
+  { value: "DSGVO", label: "konform eingerichtet" },
 ];
 
 const painPoints = [
   {
-    icon: "📞",
+    icon: "phone" as IconName,
     title: "Das Telefon klingelt ständig",
     desc: "Immer dieselben Fragen: Preise, Öffnungszeiten, Termine. Und jedes Gespräch reißt Sie aus der Arbeit.",
   },
   {
-    icon: "🌙",
+    icon: "moon" as IconName,
     title: "Anfragen kommen nach Feierabend",
-    desc: "Über die Hälfte aller Anfragen kommt abends oder am Wochenende. Wer nicht antwortet, verliert den Kunden an die Konkurrenz.",
+    desc: "Viele Anfragen kommen abends oder am Wochenende. Wer dann nicht antwortet, verliert Interessenten oft an die Konkurrenz.",
   },
   {
-    icon: "⏳",
+    icon: "clock" as IconName,
     title: "Keine Zeit für Marketing",
     desc: "Website veraltet, Google-Eintrag unvollständig, Nachrichten unbeantwortet – im Tagesgeschäft bleibt keine Zeit dafür.",
-  },
-];
-
-const valueProps = [
-  {
-    icon: (
-      <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-      </svg>
-    ),
-    title: "Persönlich vor Ort in OWL",
-    desc: "Als lokales Unternehmen aus Bielefeld kennen wir Ihre Region und sind direkt für Sie erreichbar – kein anonymes Ticket-System, kein Callcenter.",
-  },
-  {
-    icon: (
-      <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
-      </svg>
-    ),
-    title: "Einsatzbereit in 48 Stunden",
-    desc: "Kein monatelanger Rollout. Wir richten Ihren Chatbot ein, trainieren ihn auf Ihr Unternehmen und schalten ihn live – in der Regel innerhalb von 48 Stunden.",
-  },
-  {
-    icon: (
-      <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-      </svg>
-    ),
-    title: "DSGVO-konform & sicher",
-    desc: "Alle Lösungen laufen über die offizielle WhatsApp Business API und sind vollständig DSGVO-konform. Ihre Kundendaten bleiben in sicheren Händen.",
   },
 ];
 
@@ -90,76 +60,97 @@ const steps = [
   },
   {
     num: "2",
-    title: "Einrichtung in 48h",
+    title: "Einrichtung in wenigen Tagen",
     desc: "Wir bauen Ihren Chatbot, trainieren ihn auf Ihre Preise, Leistungen und häufigsten Fragen und verbinden ihn mit Website und WhatsApp.",
   },
   {
     num: "3",
-    title: "Kunden gewinnen im Schlaf",
-    desc: "Ihr Bot beantwortet Anfragen, qualifiziert Interessenten und bucht Termine – rund um die Uhr. Sie bekommen fertige Leads statt verpasster Anrufe.",
+    title: "Ihr Chatbot im Einsatz",
+    desc: "Der Bot beantwortet Anfragen, qualifiziert Interessenten und bucht Termine. Sie erhalten geordnete Anfragen statt verpasster Anrufe.",
   },
 ];
 
 const industries = [
   {
-    icon: "🚗",
+    icon: "car" as IconName,
     name: "Fahrschulen",
     desc: "Anmeldungen, Preisfragen und Theorie-Termine automatisch beantworten – auch wenn Sie gerade in der Fahrstunde sitzen.",
   },
   {
-    icon: "🔧",
+    icon: "wrench" as IconName,
     name: "Handwerker",
     desc: "Anfragen vorqualifizieren, Fotos vom Schaden direkt per WhatsApp empfangen und Besichtigungstermine buchen lassen.",
   },
   {
-    icon: "🍝",
+    icon: "utensils" as IconName,
     name: "Gastronomie",
     desc: "Reservierungen, Öffnungszeiten und Speisekarte – Ihr Bot antwortet sofort, während Ihr Team sich um die Gäste kümmert.",
   },
   {
-    icon: "💎",
+    icon: "bag" as IconName,
     name: "Einzelhandel",
     desc: "Produktberatung, Verfügbarkeit und Terminvereinbarung automatisieren – wie bei unseren Juwelier-Kunden in Bielefeld.",
   },
   {
-    icon: "💇",
+    icon: "scissors" as IconName,
     name: "Beauty & Friseure",
-    desc: "Terminbuchung und -erinnerung per WhatsApp: weniger No-Shows, volle Auslastung, kein Telefon-Pingpong.",
+    desc: "Terminbuchung und -erinnerung per WhatsApp – weniger Telefon-Pingpong im Salonalltag.",
   },
   {
-    icon: "🏢",
+    icon: "briefcase" as IconName,
     name: "Berater & Dienstleister",
-    desc: "Erstgespräche automatisch qualifizieren und terminieren – Ihr Kalender füllt sich mit passenden Anfragen statt Zeitfressern.",
+    desc: "Erstgespräche vorqualifizieren und terminieren – Ihr Kalender bekommt passende Anfragen statt Zeitfresser.",
   },
 ];
 
-const projects = [
+const projects: {
+  src: string;
+  name: string;
+  category: string;
+  kind: "client" | "example";
+  tags: string[];
+  benefit: string;
+}[] = [
   {
     src: "/akanjuwelier.jpg",
     name: "Akan Juwelier",
     category: "Einzelhandel",
-    result: "Moderne Website mit automatischer Anfragebeantwortung via WhatsApp",
+    kind: "client",
+    tags: ["Website", "WhatsApp-Anfragen"],
+    benefit: "Kundenanfragen werden automatisch per WhatsApp beantwortet – auch außerhalb der Öffnungszeiten.",
   },
   {
     src: "/kenjujuwelier.jpg",
     name: "Kenju Juwelier",
     category: "Juwelier",
-    result: "Moderne Website mit Terminbuchung & Produktberatung",
-  },
-  {
-    src: "/lokispasta.jpg",
-    name: "Loki's Pasta",
-    category: "Gastronomie",
-    example: true,
-    result: "Beispielprojekt: Moderne Website für Gastronomie mit Reservierungsfunktion",
+    kind: "client",
+    tags: ["Website", "Terminbuchung"],
+    benefit: "Kunden buchen Termine online und erhalten vorab eine erste Produktberatung.",
   },
   {
     src: "/luzdeluna.jpg",
     name: "Luz de Luna",
     category: "Dienstleistung",
-    result: "Moderne Website mit integriertem Chatbot",
+    kind: "client",
+    tags: ["Website", "KI-Chatbot"],
+    benefit: "Ein integrierter Chatbot beantwortet häufige Fragen rund um die Uhr.",
+  },
+  {
+    src: "/lokispasta.jpg",
+    name: "Loki's Pasta",
+    category: "Gastronomie",
+    kind: "example",
+    tags: ["Website", "Reservierung"],
+    benefit: "Konzept: Gäste reservieren direkt über die Website – ein Beispiel dafür, wie es für die Gastronomie aussehen kann.",
   },
 ];
+
+// Echte Kundenstimmen hier eintragen – der Abschnitt erscheint automatisch, sobald Einträge vorhanden sind.
+// Beispiel: { quote: "…", name: "Vor- und Nachname", role: "Funktion, Unternehmen" }
+const testimonials: { quote: string; name: string; role: string }[] = [];
+
+// Foto für den Ansprechpartner-Bereich: Datei in /public ablegen und hier den Pfad eintragen (z. B. "/gharbi.jpg").
+const CONTACT_PHOTO: string | null = null;
 
 const services = [
   {
@@ -192,7 +183,7 @@ const services = [
     ),
     title: "Komplett-Paket",
     desc: "Website + KI-Chatbot + WhatsApp-Marketing – alles aus einer Hand. Das beste Preis-Leistungs-Verhältnis.",
-    badge: "Empfohlen ⭐",
+    badge: "Empfohlen",
     highlight: true,
   },
 ];
@@ -204,11 +195,11 @@ const faqs = [
   },
   {
     q: "Wie schnell ist der Chatbot einsatzbereit?",
-    a: "In der Regel innerhalb von 48 Stunden. Wir trainieren den Bot auf Ihre Preise, Leistungen und häufigsten Kundenfragen und verbinden ihn mit Ihrer Website und WhatsApp. Sie müssen dafür nichts Technisches tun.",
+    a: "In der Regel innerhalb weniger Tage – das hängt auch davon ab, wie schnell Inhalte und Zugänge bereitstehen. Wir trainieren den Bot auf Ihre Preise, Leistungen und häufigsten Kundenfragen und verbinden ihn mit Ihrer Website und WhatsApp. Sie müssen dafür nichts Technisches tun.",
   },
   {
-    q: "Ist das Ganze DSGVO-konform?",
-    a: "Ja. Wir nutzen die offizielle WhatsApp Business API und richten alles DSGVO-konform ein – inklusive Datenschutzhinweisen und Einwilligungen. Ihre Kundendaten werden nicht für fremde Zwecke verwendet.",
+    q: "Wie sieht es mit dem Datenschutz aus?",
+    a: "Wir richten alles DSGVO-konform ein – inklusive Datenschutzhinweisen und Einwilligungen – und nutzen für WhatsApp die offizielle Business API. Auf Wunsch stellen wir einen Auftragsverarbeitungsvertrag (AVV) bereit. Ihre Kundendaten werden nicht für fremde Zwecke verwendet.",
   },
   {
     q: "Was passiert, wenn der Bot eine Frage nicht beantworten kann?",
@@ -247,23 +238,22 @@ export default function Home() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_#1e3a8a_0%,_transparent_65%)]" />
         <div className="absolute bottom-0 left-0 w-72 h-72 bg-blue-900/20 rounded-full blur-3xl -translate-x-1/2 translate-y-1/2" />
 
-        <div className="relative max-w-6xl mx-auto px-6 py-24 lg:py-32 grid lg:grid-cols-2 gap-14 items-center">
+        <div className="relative max-w-6xl mx-auto px-6 py-20 lg:py-28 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           <div>
             <div className="inline-flex items-center gap-2 bg-blue-700/30 text-blue-300 text-xs font-semibold px-4 py-1.5 rounded-full mb-6 border border-blue-700/40 animate-fade-up">
               <span className="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse" />
               Bielefeld & OWL · KI-Automatisierung · WhatsApp
             </div>
-            <h1 className="text-4xl lg:text-5xl xl:text-6xl font-extrabold leading-tight mb-5 animate-fade-up-delay-1">
-              Nie wieder Kunden verlieren,{" "}
-              <span className="text-blue-400">weil niemand ans Telefon geht</span>
+            <h1 className="text-4xl sm:text-[2.6rem] lg:text-5xl xl:text-[3.25rem] font-extrabold leading-[1.12] tracking-tight mb-6 animate-fade-up-delay-1">
+              Kundenanfragen sofort beantworten –{" "}
+              <span className="text-blue-400">auch nach Feierabend</span>
             </h1>
-            <p className="text-slate-300 text-lg leading-relaxed mb-8 max-w-lg animate-fade-up-delay-2">
-              Ihr KI-Chatbot beantwortet Anfragen, bucht Termine und gewinnt neue
-              Kunden – auf Website & WhatsApp, rund um die Uhr. Für Fahrschulen,
-              Handwerker und lokale Unternehmen in{" "}
-              <strong className="text-white">Bielefeld & OWL</strong>.
+            <p className="text-slate-300 text-lg leading-8 mb-9 max-w-xl animate-fade-up-delay-2">
+              Ihr KI-Chatbot beantwortet Fragen, qualifiziert Interessenten und bucht
+              Termine – auf Ihrer Website und per WhatsApp, rund um die Uhr. Für
+              Unternehmen in <strong className="text-white">Bielefeld & OWL</strong>.
             </p>
-            <div className="flex flex-wrap gap-4 animate-fade-up-delay-3">
+            <div className="flex flex-wrap gap-3 sm:gap-4 animate-fade-up-delay-3">
               <Link
                 href="/contact"
                 className="bg-blue-600 hover:bg-blue-500 text-white font-bold px-8 py-4 rounded-xl transition-all duration-200 shadow-lg shadow-blue-900/50 hover:shadow-blue-700/40 hover:-translate-y-0.5"
@@ -280,8 +270,8 @@ export default function Home() {
                 Per WhatsApp schreiben
               </a>
             </div>
-            <p className="text-slate-400 text-xs mt-5 animate-fade-up-delay-3">
-              ✓ Kostenlos & unverbindlich &nbsp;·&nbsp; ✓ Persönlicher Ansprechpartner in OWL &nbsp;·&nbsp; ✓ DSGVO-konform
+            <p className="text-slate-400 text-sm mt-6 leading-relaxed animate-fade-up-delay-3">
+              ✓ Kostenlos & unverbindlich &nbsp;·&nbsp; ✓ Persönlicher Ansprechpartner &nbsp;·&nbsp; ✓ DSGVO-konform eingerichtet
             </p>
           </div>
 
@@ -303,7 +293,7 @@ export default function Home() {
                     <p className="text-white text-sm font-semibold leading-tight">Ihr Unternehmen</p>
                     <p className="text-[#25D366] text-xs">● online – antwortet sofort</p>
                   </div>
-                  <span className="ml-auto text-slate-400 text-xs">23:47 Uhr</span>
+                  <span className="ml-auto text-slate-400 text-xs">Beispiel-Dialog</span>
                 </div>
                 {/* Messages */}
                 <div className="px-4 py-5 space-y-3 bg-[url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2240%22 height=%2240%22><circle cx=%222%22 cy=%222%22 r=%221%22 fill=%22%231f2c34%22/></svg>')]">
@@ -359,7 +349,7 @@ export default function Home() {
           <div className="grid md:grid-cols-3 gap-6">
             {painPoints.map(({ icon, title, desc }) => (
               <div key={title} className="bg-slate-50 border border-slate-100 rounded-2xl p-7">
-                <span className="text-3xl" aria-hidden="true">{icon}</span>
+                <div className="w-11 h-11 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center"><Icon name={icon} className="w-5 h-5" /></div>
                 <h3 className="text-base font-bold text-slate-900 mt-4 mb-2">{title}</h3>
                 <p className="text-slate-500 text-sm leading-relaxed">{desc}</p>
               </div>
@@ -434,7 +424,7 @@ export default function Home() {
                 key={name}
                 className="group bg-slate-50 border border-slate-100 rounded-2xl p-7 hover:bg-white hover:shadow-xl hover:border-blue-100 hover:-translate-y-1 transition-all duration-300"
               >
-                <span className="text-3xl" aria-hidden="true">{icon}</span>
+                <div className="w-11 h-11 rounded-xl bg-blue-50 group-hover:bg-blue-700 text-blue-700 group-hover:text-white flex items-center justify-center transition-colors duration-300"><Icon name={icon} className="w-5 h-5" /></div>
                 <h3 className="text-base font-bold text-slate-900 mt-4 mb-2">{name}</h3>
                 <p className="text-slate-500 text-sm leading-relaxed">{desc}</p>
               </div>
@@ -443,23 +433,76 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── Nutzenversprechen ── */}
+      {/* ── Ansprechpartner / Vertrauen ── */}
       <section className="py-20 px-6 bg-slate-50 border-y border-slate-100">
-        <div className="max-w-5xl mx-auto">
-          <div className="text-center mb-12">
-            <p className="text-blue-700 font-semibold text-sm uppercase tracking-widest mb-3">Warum Teutopilot?</p>
-            <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900">Ihr lokaler Partner für KI-Automatisierung</h2>
-          </div>
-          <div className="grid md:grid-cols-3 gap-8">
-            {valueProps.map(({ icon, title, desc }) => (
-              <div key={title} className="flex flex-col items-center text-center px-4">
-                <div className="w-12 h-12 bg-blue-100 text-blue-700 rounded-2xl flex items-center justify-center mb-4">
-                  {icon}
+        <div className="max-w-5xl mx-auto grid lg:grid-cols-5 gap-10 lg:gap-14 items-center">
+          <div className="lg:col-span-2">
+            <div className="bg-white border border-slate-100 rounded-2xl p-8 text-center shadow-sm">
+              {CONTACT_PHOTO ? (
+                <Image
+                  src={CONTACT_PHOTO}
+                  alt="Gharbi Mshko, Inhaber von Teutopilot"
+                  width={112}
+                  height={112}
+                  className="w-28 h-28 rounded-full object-cover mx-auto mb-5"
+                />
+              ) : (
+                <div
+                  className="w-28 h-28 rounded-full bg-blue-700 text-white text-3xl font-extrabold flex items-center justify-center mx-auto mb-5"
+                  aria-hidden="true"
+                >
+                  GM
                 </div>
-                <h3 className="text-base font-bold text-slate-900 mb-2">{title}</h3>
-                <p className="text-slate-500 text-sm leading-relaxed">{desc}</p>
+              )}
+              <p className="text-lg font-bold text-slate-900">Gharbi Mshko</p>
+              <p className="text-slate-500 text-sm mb-6">Inhaber · Teutopilot, Bielefeld</p>
+              <div className="flex flex-col gap-3">
+                <a
+                  href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1ebe5d] text-white font-semibold text-sm px-5 py-3 rounded-xl transition-colors"
+                >
+                  <WhatsAppIcon className="w-4 h-4" />
+                  Direkt per WhatsApp
+                </a>
+                <a
+                  href="mailto:hallo@teutopilot.de"
+                  className="flex items-center justify-center gap-2 bg-white border border-slate-200 hover:border-blue-300 text-slate-700 font-semibold text-sm px-5 py-3 rounded-xl transition-colors"
+                >
+                  <Icon name="mail" className="w-4 h-4" />
+                  hallo@teutopilot.de
+                </a>
               </div>
-            ))}
+            </div>
+          </div>
+          <div className="lg:col-span-3">
+            <p className="text-blue-700 font-semibold text-sm uppercase tracking-widest mb-3">Persönlich statt anonym</p>
+            <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-5">
+              Sie sprechen direkt mit dem, der Ihre Lösung baut
+            </h2>
+            <p className="text-slate-600 leading-relaxed mb-7">
+              Teutopilot ist ein lokales Unternehmen aus Bielefeld. Vom ersten Gespräch bis zur
+              laufenden Betreuung haben Sie einen festen Ansprechpartner, der Ihre Region und Ihre
+              Branche kennt.
+            </p>
+            <ul className="space-y-5">
+              {[
+                { icon: "chat" as IconName, title: "Direkter Draht", desc: "Antworten per WhatsApp oder E-Mail – ohne Ticket-System und ohne Warteschleife." },
+                { icon: "mapPin" as IconName, title: "Vor Ort in OWL", desc: "Auf Wunsch persönliche Termine in Bielefeld und Umgebung." },
+                { icon: "shield" as IconName, title: "Datenschutz von Anfang an", desc: "DSGVO-konform eingerichtet, mit Datenschutzhinweisen und auf Wunsch AVV." },
+              ].map(({ icon, title, desc }) => (
+                <li key={title} className="flex gap-4">
+                  <div className="w-11 h-11 shrink-0 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center">
+                    <Icon name={icon} className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <p className="font-bold text-slate-900">{title}</p>
+                    <p className="text-slate-500 text-sm leading-relaxed">{desc}</p>
+                  </div>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>
@@ -471,42 +514,64 @@ export default function Home() {
             <p className="text-blue-700 font-semibold text-sm uppercase tracking-widest mb-3">Referenzen</p>
             <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Unsere Projekte in Bielefeld &amp; OWL</h2>
             <p className="text-slate-500 text-lg max-w-xl mx-auto">
-              Moderne Websites und Automatisierung für lokale Unternehmen – echte Kundenprojekte und Beispielprojekte.
+              Echte Kundenprojekte und Beispielprojekte – klar gekennzeichnet.
             </p>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {projects.map(({ src, name, category, result, example }) => (
-              <div
+          <div className="grid md:grid-cols-2 gap-8">
+            {projects.map(({ src, name, category, kind, tags, benefit }) => (
+              <article
                 key={name}
-                className="group bg-white border border-slate-100 rounded-2xl overflow-hidden hover:shadow-xl hover:border-blue-100 hover:-translate-y-1 transition-all duration-300"
+                className="group bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-blue-100 transition-all duration-300 flex flex-col"
               >
-                <div className="relative h-48 bg-slate-100 overflow-hidden">
+                <div className="relative h-56 bg-slate-100 overflow-hidden">
                   <Image
                     src={src}
-                    alt={`${name} – Referenz Teutopilot`}
+                    alt={`Startseite der Website von ${name}`}
                     fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-500"
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                    sizes="(max-width: 768px) 100vw, 50vw"
                   />
-                  <span className="absolute top-3 left-3 bg-blue-700 text-white text-[10px] font-bold px-2 py-1 rounded-full">
-                    {category}
-                  </span>
-                  {example && (
-                    <span className="absolute top-3 right-3 bg-amber-100 text-amber-800 text-[10px] font-bold px-2 py-1 rounded-full">
-                      Beispielprojekt
+                </div>
+                <div className="p-6 flex flex-col flex-1">
+                  <div className="flex flex-wrap items-center gap-2 mb-3">
+                    <span
+                      className={`text-xs font-bold px-2.5 py-1 rounded-full ${
+                        kind === "client"
+                          ? "bg-blue-50 text-blue-700 border border-blue-200"
+                          : "bg-amber-50 text-amber-800 border border-amber-200"
+                      }`}
+                    >
+                      {kind === "client" ? "Kundenprojekt" : "Beispielprojekt"}
                     </span>
-                  )}
+                    <span className="text-xs text-slate-500">{category}</span>
+                  </div>
+                  <h3 className="font-bold text-slate-900 text-lg mb-2">{name}</h3>
+                  <p className="text-slate-600 text-sm leading-relaxed mb-4 flex-1">{benefit}</p>
+                  <ul className="flex flex-wrap gap-2" aria-label="Umgesetzte Lösung">
+                    {tags.map((t) => (
+                      <li key={t} className="text-xs font-medium text-slate-600 bg-slate-100 rounded-md px-2 py-1">
+                        {t}
+                      </li>
+                    ))}
+                  </ul>
                 </div>
-                <div className="p-5">
-                  <h3 className="font-bold text-slate-900 text-base mb-1">{name}</h3>
-                  <p className="text-slate-500 text-xs leading-relaxed">{result}</p>
-                </div>
-              </div>
+              </article>
             ))}
           </div>
-          <p className="text-center text-slate-500 text-sm mt-8">
-            Weitere Referenzen & Details im persönlichen Gespräch.
-          </p>
+
+          {testimonials.length > 0 && (
+            <div className="grid md:grid-cols-2 gap-6 mt-12">
+              {testimonials.map(({ quote, name, role }) => (
+                <figure key={name} className="bg-slate-50 border border-slate-100 rounded-2xl p-7">
+                  <blockquote className="text-slate-700 leading-relaxed mb-4">„{quote}“</blockquote>
+                  <figcaption className="text-sm">
+                    <span className="font-semibold text-slate-900">{name}</span>
+                    <span className="text-slate-500"> · {role}</span>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          )}
         </div>
       </section>
 
@@ -517,7 +582,7 @@ export default function Home() {
             <p className="text-blue-700 font-semibold text-sm uppercase tracking-widest mb-3">Was wir tun</p>
             <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Unsere Kernleistungen</h2>
             <p className="text-slate-500 text-lg max-w-xl mx-auto">
-              Drei fokussierte Lösungen, die Ihr Unternehmen automatisch wachsen lassen.
+              Drei Bausteine – einzeln oder kombiniert.
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
@@ -618,9 +683,9 @@ export default function Home() {
             Bereit, keine Anfrage mehr zu verpassen?
           </h2>
           <p className="text-slate-400 text-lg mb-10 max-w-lg mx-auto">
-            In einem kostenlosen 15-Minuten-Gespräch zeigen wir Ihnen, wie viele
-            Anfragen und wie viel Zeit ein KI-Chatbot für Ihr Unternehmen gewinnt.
-            Unverbindlich, ehrlich, auf Deutsch.
+            In einem kostenlosen 15-Minuten-Gespräch klären wir, wo Ihnen heute
+            Anfragen verloren gehen und was ein KI-Chatbot für Sie übernehmen kann.
+            Unverbindlich und ehrlich.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -640,7 +705,7 @@ export default function Home() {
             </a>
           </div>
           <p className="text-slate-500 text-sm mt-6">
-            hallo@teutopilot.de · Bielefeld & OWL · Antwort meist innerhalb weniger Minuten
+            hallo@teutopilot.de · Bielefeld & OWL · Antwort in der Regel innerhalb von 24 Stunden
           </p>
         </div>
       </section>

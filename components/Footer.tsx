@@ -84,7 +84,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-slate-800">
-        <div className="max-w-6xl mx-auto px-6 py-5 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs">
+        <div className="max-w-6xl mx-auto px-6 pt-5 pb-24 sm:pb-5 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs">
           <p>© {new Date().getFullYear()} Teutopilot. Alle Rechte vorbehalten.</p>
           <div className="flex gap-4">
             <Link href="/impressum" className="inline-block py-1 hover:text-white transition-colors">Impressum</Link>

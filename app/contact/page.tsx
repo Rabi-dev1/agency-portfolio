@@ -53,7 +53,7 @@ export default function ContactPage() {
           <div>
             <h2 className="text-2xl font-bold text-slate-900 mb-2">Direkter Kontakt</h2>
             <p className="text-slate-500 mb-8 leading-relaxed">
-              Wählen Sie den Weg, der für Sie am bequemsten ist. Wir antworten persönlich – kein Callcenter, kein Ticket-System.
+              Wählen Sie den Weg, der für Sie am bequemsten ist. Wir antworten persönlich.
             </p>
             <div className="space-y-4">
               {contactItems.map(({ icon, label, value, href, highlight }) => (
@@ -103,7 +103,7 @@ export default function ContactPage() {
             </a>
 
             <div className="mt-6 p-4 bg-slate-50 rounded-xl border border-slate-100 text-sm text-slate-500 leading-relaxed">
-              💡 <strong className="text-slate-700">Tipp:</strong> WhatsApp ist der schnellste Weg.
+              <strong className="text-slate-700">Tipp:</strong> WhatsApp ist der schnellste Weg.
               Wir antworten meistens innerhalb weniger Stunden – persönlich, ohne automatische Antwort.
             </div>
           </div>
