@@ -34,8 +34,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/logo.png",
-        width: 512,
-        height: 512,
+        width: 800,
+        height: 800,
         alt: "Teutopilot Logo",
       },
     ],
