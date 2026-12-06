@@ -20,8 +20,8 @@ export default function DatenschutzPage() {
               <strong>Gharbi Mshko</strong><br />
               Teutopilot<br />
               E-Mail:{" "}
-              <a href="mailto:Kundenpilott@gmail.com" className="text-blue-700 hover:underline">
-                Kundenpilott@gmail.com
+              <a href="mailto:hallo@teutopilot.de" className="text-blue-700 hover:underline">
+                hallo@teutopilot.de
               </a>
             </address>
           </section>

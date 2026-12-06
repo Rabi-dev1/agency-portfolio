@@ -43,7 +43,7 @@ UNTERNEHMEN
 - Name: Teutopilot | Slogan: "Mehr Anfragen. Weniger Aufwand."
 - Inhaber: Gharbi Mshko – persoenlicher Ansprechpartner vor Ort in Bielefeld
 - Adresse: Buesumerstrasse 31, 33729 Bielefeld (Ostwestfalen-Lippe / OWL)
-- E-Mail: Kundenpilott@gmail.com
+- E-Mail: hallo@teutopilot.de
 - WhatsApp: https://wa.me/4917687910568
 - Website: https://teutopilot.de
 - LOKALER VORTEIL: Wir sind selbst in Bielefeld ansaessig und kennen die Region OWL sehr gut.

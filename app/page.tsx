@@ -635,7 +635,7 @@ export default function Home() {
             </a>
           </div>
           <p className="text-slate-500 text-sm mt-6">
-            Kundenpilott@gmail.com · Bielefeld & OWL · Antwort meist innerhalb weniger Minuten
+            hallo@teutopilot.de · Bielefeld & OWL · Antwort meist innerhalb weniger Minuten
           </p>
         </div>
       </section>

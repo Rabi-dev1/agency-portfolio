@@ -57,7 +57,7 @@ export async function POST(req: NextRequest) {
 
     await transporter.sendMail({
       from: `"Teutopilot Website" <${process.env.GMAIL_USER}>`,
-      to: process.env.CONTACT_TO_EMAIL || "Kundenpilott@gmail.com",
+      to: process.env.CONTACT_TO_EMAIL || "hallo@teutopilot.de",
       replyTo: email,
       subject: `Neue Anfrage: ${(subject || "Allgemeine Anfrage").replace(/[\r\n]/g, " ")} – von ${name.replace(/[\r\n]/g, " ")}`,
       html: `

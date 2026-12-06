@@ -26,8 +26,8 @@ const contactItems = [
       </svg>
     ),
     label: "E-Mail",
-    value: "Kundenpilott@gmail.com",
-    href: "mailto:Kundenpilott@gmail.com",
+    value: "hallo@teutopilot.de",
+    href: "mailto:hallo@teutopilot.de",
     highlight: false,
   },
 ];

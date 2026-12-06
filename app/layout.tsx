@@ -50,7 +50,7 @@ const localBusinessSchema = {
   description:
     "KI-Chatbots, WhatsApp-Marketing und Prozessautomatisierung für lokale Unternehmen in Bielefeld und OWL.",
   url: "https://teutopilot.de",
-  email: "Kundenpilott@gmail.com",
+  email: "hallo@teutopilot.de",
   telephone: "+4917687910568",
   address: {
     "@type": "PostalAddress",
