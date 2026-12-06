@@ -150,7 +150,8 @@ const projects = [
     src: "/lokispasta.jpg",
     name: "Loki's Pasta",
     category: "Gastronomie",
-    result: "Moderne Website für Gastronomie mit Reservierungsfunktion",
+    example: true,
+    result: "Beispielprojekt: Moderne Website für Gastronomie mit Reservierungsfunktion",
   },
   {
     src: "/luzdeluna.jpg",
@@ -468,13 +469,13 @@ export default function Home() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-14">
             <p className="text-blue-700 font-semibold text-sm uppercase tracking-widest mb-3">Referenzen</p>
-            <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Lokale Unternehmen, die uns vertrauen</h2>
+            <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Unsere Projekte in Bielefeld &amp; OWL</h2>
             <p className="text-slate-500 text-lg max-w-xl mx-auto">
-              Moderne Websites und Automatisierung, erfolgreich umgesetzt in Bielefeld und OWL.
+              Moderne Websites und Automatisierung für lokale Unternehmen – echte Kundenprojekte und Beispielprojekte.
             </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {projects.map(({ src, name, category, result }) => (
+            {projects.map(({ src, name, category, result, example }) => (
               <div
                 key={name}
                 className="group bg-white border border-slate-100 rounded-2xl overflow-hidden hover:shadow-xl hover:border-blue-100 hover:-translate-y-1 transition-all duration-300"
@@ -490,6 +491,11 @@ export default function Home() {
                   <span className="absolute top-3 left-3 bg-blue-700 text-white text-[10px] font-bold px-2 py-1 rounded-full">
                     {category}
                   </span>
+                  {example && (
+                    <span className="absolute top-3 right-3 bg-amber-100 text-amber-800 text-[10px] font-bold px-2 py-1 rounded-full">
+                      Beispielprojekt
+                    </span>
+                  )}
                 </div>
                 <div className="p-5">
                   <h3 className="font-bold text-slate-900 text-base mb-1">{name}</h3>
