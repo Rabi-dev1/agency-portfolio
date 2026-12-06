@@ -3,13 +3,13 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "KI-Chatbot & WhatsApp-Automatisierung Bielefeld | Kundenpilot",
+  title: "KI-Chatbot & WhatsApp-Automatisierung Bielefeld | Teutopilot",
   description:
     "KI-Chatbots und WhatsApp-Marketing für Fahrschulen, Handwerker und lokale Unternehmen in Bielefeld & OWL. 24/7 automatisch Kunden gewinnen – Einrichtung in 48h.",
   keywords:
     "KI-Chatbot Bielefeld, WhatsApp Bot OWL, Chatbot Ostwestfalen, WhatsApp Marketing Bielefeld, Automatisierung lokale Unternehmen",
   openGraph: {
-    title: "KI-Chatbot & WhatsApp-Automatisierung Bielefeld | Kundenpilot",
+    title: "KI-Chatbot & WhatsApp-Automatisierung Bielefeld | Teutopilot",
     description:
       "KI-Chatbots und WhatsApp-Marketing für Fahrschulen, Handwerker und lokale Unternehmen in Bielefeld & OWL. 24/7 automatisch Kunden gewinnen.",
   },
@@ -289,7 +289,7 @@ export default function Home() {
                 <div className="flex items-center gap-3 bg-[#1f2c34] px-4 py-3">
                   <Image
                     src="/pilo-avatar.png"
-                    alt="Pilo – KI-Assistent von Kundenpilot"
+                    alt="Pilo – KI-Assistent von Teutopilot"
                     width={38}
                     height={38}
                     className="rounded-full"
@@ -447,7 +447,7 @@ export default function Home() {
       <section className="py-20 px-6 bg-slate-50 border-y border-slate-100">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
-            <p className="text-blue-700 font-semibold text-sm uppercase tracking-widest mb-3">Warum Kundenpilot?</p>
+            <p className="text-blue-700 font-semibold text-sm uppercase tracking-widest mb-3">Warum Teutopilot?</p>
             <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900">Ihr lokaler Partner für KI-Automatisierung</h2>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
@@ -483,7 +483,7 @@ export default function Home() {
                 <div className="relative h-48 bg-slate-100 overflow-hidden">
                   <Image
                     src={src}
-                    alt={`${name} – Referenz Kundenpilot`}
+                    alt={`${name} – Referenz Teutopilot`}
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"

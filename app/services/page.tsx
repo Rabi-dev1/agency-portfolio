@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Leistungen & Pakete – KI-Chatbot & SEO-Website Bielefeld | Kundenpilot",
+  title: "Leistungen & Pakete – KI-Chatbot & SEO-Website Bielefeld | Teutopilot",
   description:
     "KI-Chatbots, professionelle SEO-Websites und WhatsApp-Marketing für lokale Unternehmen in Bielefeld & OWL. Individuelles Angebot auf Anfrage.",
   keywords:

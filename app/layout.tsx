@@ -14,8 +14,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.kundenpilot.site"),
-  title: "Kundenpilot – KI-Chatbot & WhatsApp-Automatisierung Bielefeld",
+  metadataBase: new URL("https://teutopilot.de"),
+  title: "Teutopilot – KI-Chatbot & WhatsApp-Automatisierung Bielefeld",
   description:
     "KI-Chatbots und WhatsApp-Marketing für lokale Unternehmen in Bielefeld & OWL. Mehr Anfragen. Weniger Aufwand. 24/7 automatisch Kunden gewinnen.",
   keywords:
@@ -24,11 +24,11 @@ export const metadata: Metadata = {
     icon: "/logo.png",
   },
   openGraph: {
-    title: "Kundenpilot – KI-Chatbot & WhatsApp-Automatisierung Bielefeld",
+    title: "Teutopilot – KI-Chatbot & WhatsApp-Automatisierung Bielefeld",
     description:
       "KI-Chatbots und WhatsApp-Marketing für lokale Unternehmen in Bielefeld & OWL. Mehr Anfragen. Weniger Aufwand.",
-    url: "https://www.kundenpilot.site",
-    siteName: "Kundenpilot",
+    url: "https://teutopilot.de",
+    siteName: "Teutopilot",
     locale: "de_DE",
     type: "website",
     images: [
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
         url: "/logo.png",
         width: 512,
         height: 512,
-        alt: "Kundenpilot Logo",
+        alt: "Teutopilot Logo",
       },
     ],
   },
@@ -46,10 +46,10 @@ export const metadata: Metadata = {
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  name: "Kundenpilot",
+  name: "Teutopilot",
   description:
     "KI-Chatbots, WhatsApp-Marketing und Prozessautomatisierung für lokale Unternehmen in Bielefeld und OWL.",
-  url: "https://www.kundenpilot.site",
+  url: "https://teutopilot.de",
   email: "Kundenpilott@gmail.com",
   telephone: "+4917687910568",
   address: {

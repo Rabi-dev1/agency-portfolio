@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: "/api/",
     },
-    sitemap: "https://www.kundenpilot.site/sitemap.xml",
+    sitemap: "https://teutopilot.de/sitemap.xml",
   };
 }

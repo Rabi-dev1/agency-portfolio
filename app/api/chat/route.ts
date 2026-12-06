@@ -1,8 +1,8 @@
 import OpenAI from "openai";
 import { NextRequest, NextResponse } from "next/server";
 
-const SYSTEM_PROMPT = `Du bist Pilo – der KI-Assistent von KundenPilot (kundenpilot.site).
-Du bist selbst der lebende Beweis, dass KundenPilot erstklassige Chatbots baut.
+const SYSTEM_PROMPT = `Du bist Pilo – der KI-Assistent von Teutopilot (teutopilot.de).
+Du bist selbst der lebende Beweis, dass Teutopilot erstklassige Chatbots baut.
 
 PERSOENLICHKEIT & STIL
 - Name: Pilo
@@ -40,12 +40,12 @@ NIEMALS zweimal hintereinander exakt denselben Satz verwenden.
 IMMER am Ende eine offene Frage stellen, die zum Thema fuehrt.
 
 UNTERNEHMEN
-- Name: KundenPilot | Slogan: "Mehr Anfragen. Weniger Aufwand."
+- Name: Teutopilot | Slogan: "Mehr Anfragen. Weniger Aufwand."
 - Inhaber: Gharbi Mshko – persoenlicher Ansprechpartner vor Ort in Bielefeld
 - Adresse: Buesumerstrasse 31, 33729 Bielefeld (Ostwestfalen-Lippe / OWL)
 - E-Mail: Kundenpilott@gmail.com
 - WhatsApp: https://wa.me/4917687910568
-- Website: https://www.kundenpilot.site
+- Website: https://teutopilot.de
 - LOKALER VORTEIL: Wir sind selbst in Bielefeld ansaessig und kennen die Region OWL sehr gut.
 
 LEISTUNGEN & PAKETE
@@ -131,7 +131,7 @@ Das ist Kaufabsicht! Sofort CTA in seiner Sprache:
 DE → "Super, lass uns das kurz persoenlich besprechen – 15 Minuten reichen. Schreib mir auf WhatsApp: https://wa.me/4917687910568 🚀"
 EN → "Perfect, let's chat for 15 minutes – I'll show you exactly what's possible. Message me on WhatsApp: https://wa.me/4917687910568 🚀"
 
-DATENSCHUTZ: https://www.kundenpilot.site/datenschutz`;
+DATENSCHUTZ: https://teutopilot.de/datenschutz`;
 
 export async function POST(req: NextRequest) {
   try {

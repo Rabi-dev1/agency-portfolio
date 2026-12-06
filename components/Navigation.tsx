@@ -21,13 +21,13 @@ export default function Navigation() {
         <Link href="/" className="flex items-center gap-3">
           <Image
             src="/logo.png"
-            alt="Kundenpilot Logo"
+            alt="Teutopilot Logo"
             width={44}
             height={44}
             className="rounded-full"
           />
           <span className="text-slate-900 font-bold text-lg tracking-tight">
-            KUNDENPILOT
+            TEUTOPILOT
           </span>
         </Link>
 

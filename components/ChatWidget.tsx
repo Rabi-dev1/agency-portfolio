@@ -13,11 +13,11 @@ const INITIAL_MESSAGE: Message = {
   id: "init",
   role: "assistant",
   content:
-    "Hey! 👋 Ich bin **Pilo**, dein KI-Assistent von KundenPilot.\n\nWie kann ich dir helfen?",
+    "Hey! 👋 Ich bin **Pilo**, dein KI-Assistent von Teutopilot.\n\nWie kann ich dir helfen?",
 };
 
 const QUICK_REPLIES = [
-  "Was macht KundenPilot?",
+  "Was macht Teutopilot?",
   "Wie funktioniert der Chatbot?",
   "Preise & Pakete",
   "Kostenlose Demo 🚀",
@@ -178,7 +178,7 @@ export default function ChatWidget() {
           </div>
           <div className="flex-1 min-w-0">
             <p className="text-white font-bold text-base leading-tight">Pilo</p>
-            <p className="text-slate-400 text-xs">KundenPilot · Online</p>
+            <p className="text-slate-400 text-xs">Teutopilot · Online</p>
           </div>
           <button
             onClick={() => setIsOpen(false)}

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Datenschutzerklärung – Kundenpilot",
-  description: "Datenschutzerklärung gemäß DSGVO für kundenpilot.site",
+  title: "Datenschutzerklärung – Teutopilot",
+  description: "Datenschutzerklärung gemäß DSGVO für teutopilot.de",
 };
 
 export default function DatenschutzPage() {
@@ -18,7 +18,7 @@ export default function DatenschutzPage() {
             <h2 className="text-xl font-bold text-slate-900 mb-3">1. Verantwortlicher</h2>
             <address className="not-italic leading-relaxed">
               <strong>Gharbi Mshko</strong><br />
-              Kundenpilot<br />
+              Teutopilot<br />
               E-Mail:{" "}
               <a href="mailto:Kundenpilott@gmail.com" className="text-blue-700 hover:underline">
                 Kundenpilott@gmail.com

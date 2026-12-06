@@ -10,12 +10,12 @@ export default function Footer() {
           <div className="flex items-center gap-3 mb-4">
             <Image
               src="/logo.png"
-              alt="Kundenpilot Logo"
+              alt="Teutopilot Logo"
               width={36}
               height={36}
               className="rounded-full"
             />
-            <span className="text-white font-bold tracking-tight">KUNDENPILOT</span>
+            <span className="text-white font-bold tracking-tight">TEUTOPILOT</span>
           </div>
           <p className="text-sm leading-relaxed mb-5">
             Mehr Anfragen. Weniger Aufwand.<br />
@@ -85,7 +85,7 @@ export default function Footer() {
 
       <div className="border-t border-slate-800">
         <div className="max-w-6xl mx-auto px-6 py-5 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs">
-          <p>© {new Date().getFullYear()} Kundenpilot. Alle Rechte vorbehalten.</p>
+          <p>© {new Date().getFullYear()} Teutopilot. Alle Rechte vorbehalten.</p>
           <div className="flex gap-4">
             <Link href="/impressum" className="hover:text-white transition-colors">Impressum</Link>
             <Link href="/datenschutz" className="hover:text-white transition-colors">Datenschutz</Link>

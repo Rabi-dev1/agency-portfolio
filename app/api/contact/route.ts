@@ -56,7 +56,7 @@ export async function POST(req: NextRequest) {
     });
 
     await transporter.sendMail({
-      from: `"KundenPilot Website" <${process.env.GMAIL_USER}>`,
+      from: `"Teutopilot Website" <${process.env.GMAIL_USER}>`,
       to: process.env.CONTACT_TO_EMAIL || "Kundenpilott@gmail.com",
       replyTo: email,
       subject: `Neue Anfrage: ${(subject || "Allgemeine Anfrage").replace(/[\r\n]/g, " ")} – von ${name.replace(/[\r\n]/g, " ")}`,
@@ -64,7 +64,7 @@ export async function POST(req: NextRequest) {
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; background: #f8fafc; border-radius: 12px;">
           <div style="background: #0f172a; padding: 20px 24px; border-radius: 8px; margin-bottom: 24px;">
             <h1 style="color: white; margin: 0; font-size: 20px;">📩 Neue Kontaktanfrage</h1>
-            <p style="color: #94a3b8; margin: 4px 0 0; font-size: 14px;">KundenPilot Website</p>
+            <p style="color: #94a3b8; margin: 4px 0 0; font-size: 14px;">Teutopilot Website</p>
           </div>
 
           <div style="background: white; border-radius: 8px; padding: 20px 24px; margin-bottom: 16px; border: 1px solid #e2e8f0;">
@@ -101,7 +101,7 @@ export async function POST(req: NextRequest) {
           </div>
 
           <p style="color: #94a3b8; font-size: 12px; text-align: center; margin-top: 20px;">
-            Gesendet über kundenpilot.site
+            Gesendet über teutopilot.de
           </p>
         </div>
       `,

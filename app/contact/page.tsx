@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Kontakt – Kundenpilot Bielefeld",
+  title: "Kontakt – Teutopilot Bielefeld",
   description:
-    "Kontaktieren Sie Kundenpilot für KI-Chatbots, WhatsApp-Marketing und Prozessautomatisierung in Bielefeld & OWL. Kostenloses Erstgespräch – wir melden uns innerhalb von 24 Stunden.",
+    "Kontaktieren Sie Teutopilot für KI-Chatbots, WhatsApp-Marketing und Prozessautomatisierung in Bielefeld & OWL. Kostenloses Erstgespräch – wir melden uns innerhalb von 24 Stunden.",
 };
 
 const contactItems = [

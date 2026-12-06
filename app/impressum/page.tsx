@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Impressum – Kundenpilot",
-  description: "Impressum und Anbieterkennzeichnung gemäß § 5 TMG für Kundenpilot, Gharbi Mshko, Bielefeld.",
+  title: "Impressum – Teutopilot",
+  description: "Impressum und Anbieterkennzeichnung gemäß § 5 TMG für Teutopilot, Gharbi Mshko, Bielefeld.",
 };
 
 export default function ImpressumPage() {
@@ -17,7 +17,7 @@ export default function ImpressumPage() {
             <h2 className="text-xl font-bold text-slate-900 mb-3">Anbieter</h2>
             <address className="not-italic leading-relaxed">
               <strong>Gharbi Mshko</strong><br />
-              Kundenpilot<br />
+              Teutopilot<br />
               Büsumerstraße 31<br />
               33729 Bielefeld<br />
               Deutschland
