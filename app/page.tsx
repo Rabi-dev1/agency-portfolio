@@ -116,11 +116,13 @@ const projects: {
   kind: "client" | "example";
   tags: string[];
   benefit: string;
+  url?: string;
 }[] = [
   {
     src: "/akanjuwelier.jpg",
     name: "Akan Juwelier",
-    category: "Einzelhandel",
+    category: "Juwelier",
+    url: "https://akanjuwelier.com/",
     kind: "client",
     tags: ["Website"],
     benefit: "Moderne, schnelle Website für den Juwelier – mobil optimiert und klar aufgebaut.",
@@ -128,6 +130,7 @@ const projects: {
   {
     src: "/kenjujuwelier.jpg",
     name: "Kenju Juwelier",
+    url: "https://kenju.de/",
     category: "Juwelier",
     kind: "client",
     tags: ["Website", "Terminformular"],
@@ -136,10 +139,11 @@ const projects: {
   {
     src: "/luzdeluna.jpg",
     name: "Luz de Luna",
-    category: "Dienstleistung",
+    category: "Gastronomie",
+    url: "https://www.luz-de-luna.info/",
     kind: "client",
     tags: ["Website"],
-    benefit: "Professionelle Website, die das Angebot übersichtlich und ansprechend zeigt.",
+    benefit: "Professionelle Website für das Restaurant – Speisekarte und Reservierung übersichtlich und ansprechend.",
   },
   {
     src: "/lokispasta.jpg",
@@ -542,10 +546,10 @@ export default function Home() {
             </p>
           </div>
           <div className="grid md:grid-cols-2 gap-8">
-            {projects.map(({ src, name, category, kind, tags, benefit }) => (
+            {projects.map(({ src, name, category, kind, tags, benefit, url }) => (
               <article
                 key={name}
-                className="group bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-blue-100 transition-all duration-300 flex flex-col"
+                className="group relative bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-blue-100 transition-all duration-300 flex flex-col"
               >
                 <div className="relative h-56 bg-slate-100 overflow-hidden">
                   <Image
@@ -569,7 +573,21 @@ export default function Home() {
                     </span>
                     <span className="text-xs text-slate-500">{category}</span>
                   </div>
-                  <h3 className="font-bold text-slate-900 text-lg mb-2">{name}</h3>
+                  <h3 className="font-bold text-slate-900 text-lg mb-2">
+                    {url ? (
+                      <a
+                        href={url}
+                        target="_blank"
+                        rel="noopener"
+                        className="after:absolute after:inset-0 hover:text-blue-700"
+                        aria-label={`${name} – Website öffnen (neuer Tab)`}
+                      >
+                        {name} <span aria-hidden="true">↗</span>
+                      </a>
+                    ) : (
+                      name
+                    )}
+                  </h3>
                   <p className="text-slate-600 text-sm leading-relaxed mb-4 flex-1">{benefit}</p>
                   <ul className="flex flex-wrap gap-2" aria-label="Umgesetzte Lösung">
                     {tags.map((t) => (
