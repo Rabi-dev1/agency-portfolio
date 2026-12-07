@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect, useCallback } from "react";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 
 interface Message {
   id: string;
@@ -84,6 +85,7 @@ function UserMessage({ content }: { content: string }) {
 }
 
 export default function ChatWidget() {
+  const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
   const [showBadge, setShowBadge] = useState(false);
   const [messages, setMessages] = useState<Message[]>([INITIAL_MESSAGE]);
@@ -160,6 +162,9 @@ export default function ChatWidget() {
     },
     [messages, isLoading]
   );
+
+  // Auf Demo-Seiten gibt es einen eigenen Chat – Pilo ausblenden
+  if (pathname?.startsWith("/demo")) return null;
 
   return (
     <>

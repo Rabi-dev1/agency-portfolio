@@ -1,5 +1,6 @@
 import OpenAI from "openai";
 import { NextRequest, NextResponse } from "next/server";
+import { buildDemoPrompt, getDemo } from "@/lib/demos";
 
 const SYSTEM_PROMPT = `Du bist Pilo – der KI-Assistent von Teutopilot (teutopilot.de).
 Du bist selbst der lebende Beweis, dass Teutopilot erstklassige Chatbots baut.
@@ -85,10 +86,11 @@ ZIELGRUPPEN (Fokus Bielefeld & OWL)
 Fahrschulen, Handwerker, Berater & Coaches, Immobilienmakler, Einzelhandel, Gastronomie, Dienstleister in Bielefeld, Guetersloh, Paderborn, Herford, Minden und der ganzen Region OWL.
 
 REFERENZEN
-- Akan Juwelier: Automatische Anfragebeantwortung via WhatsApp
-- Kenju Juwelier: Terminbuchung & Produktanfragen automatisiert
+- Akan Juwelier: Website (Kundenprojekt)
+- Kenju Juwelier: Website mit Terminformular (Kundenprojekt)
+- Luz de Luna: Website fuer ein Restaurant (Kundenprojekt)
 - Loki's Pasta: Beispielprojekt (Demo-Website fuer Gastronomie mit Reservierungsfunktion) – NICHT als echten Kunden bezeichnen
-- Luz de Luna: 24/7 Chatbot fuer Kundenanfragen
+- Die Kundenprojekte sind Websites. KI-Chatbots und WhatsApp-Automatisierung bei Kunden NICHT als bereits umgesetzte Referenzen darstellen.
 Hinweis: Weitere Details gerne im persoenlichen Gespraech.
 
 PREISE
@@ -199,13 +201,17 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "Ungueltige Anfrage." }, { status: 400 });
     }
 
+    // Demo-Modus: Prompt kommt ausschliesslich serverseitig aus lib/demos.ts (nie vom Client)
+    const demo = typeof body.demo === "string" ? getDemo(body.demo) : undefined;
+    const systemPrompt = demo ? buildDemoPrompt(demo) : SYSTEM_PROMPT;
+
     const client = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
 
     const response = await client.chat.completions.create({
       model: "gpt-4o-mini",
       max_tokens: 400,
       temperature: 0.7,
-      messages: [{ role: "system", content: SYSTEM_PROMPT }, ...safeMessages],
+      messages: [{ role: "system", content: systemPrompt }, ...safeMessages],
     });
 
     const reply = response.choices[0]?.message?.content;
