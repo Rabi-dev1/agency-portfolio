@@ -46,6 +46,13 @@ export default function Navigation() {
               {label}
             </Link>
           ))}
+          <a
+            href="tel:+4917687910568"
+            className="flex items-center gap-2 text-sm font-semibold text-slate-800 hover:text-blue-700 transition-colors"
+          >
+            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.95.68l1.5 4.5a1 1 0 01-.5 1.2l-2.26 1.13a11 11 0 005.52 5.52l1.13-2.26a1 1 0 011.2-.5l4.5 1.5a1 1 0 01.68.95V19a2 2 0 01-2 2h-1C9.72 21 3 14.28 3 6V5z" /></svg>
+            0176 87910568
+          </a>
           <Link
             href="/contact"
             className="bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition-colors"
@@ -54,9 +61,18 @@ export default function Navigation() {
           </Link>
         </div>
 
-        {/* Mobile burger */}
+        {/* Mobile: Anrufen + Burger */}
+        <div className="md:hidden flex items-center gap-1">
+        <a
+          href="tel:+4917687910568"
+          aria-label="Anrufen: 0176 87910568"
+          className="flex items-center gap-1.5 bg-blue-700 text-white text-sm font-semibold px-3.5 py-2 rounded-lg"
+        >
+          <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.95.68l1.5 4.5a1 1 0 01-.5 1.2l-2.26 1.13a11 11 0 005.52 5.52l1.13-2.26a1 1 0 011.2-.5l4.5 1.5a1 1 0 01.68.95V19a2 2 0 01-2 2h-1C9.72 21 3 14.28 3 6V5z" /></svg>
+          Anrufen
+        </a>
         <button
-          className="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100"
+          className="p-2 rounded-lg text-slate-700 hover:bg-slate-100"
           onClick={() => setOpen(!open)}
           aria-label="Menü"
           aria-expanded={open}
@@ -69,6 +85,7 @@ export default function Navigation() {
             )}
           </svg>
         </button>
+        </div>
       </div>
 
       {/* Mobile menu */}
