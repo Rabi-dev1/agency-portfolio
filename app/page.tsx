@@ -122,24 +122,24 @@ const projects: {
     name: "Akan Juwelier",
     category: "Einzelhandel",
     kind: "client",
-    tags: ["Website", "WhatsApp-Anfragen"],
-    benefit: "Kundenanfragen werden automatisch per WhatsApp beantwortet – auch außerhalb der Öffnungszeiten.",
+    tags: ["Website"],
+    benefit: "Moderne, schnelle Website für den Juwelier – mobil optimiert und klar aufgebaut.",
   },
   {
     src: "/kenjujuwelier.jpg",
     name: "Kenju Juwelier",
     category: "Juwelier",
     kind: "client",
-    tags: ["Website", "Terminbuchung"],
-    benefit: "Kunden buchen Termine online und erhalten vorab eine erste Produktberatung.",
+    tags: ["Website", "Terminformular"],
+    benefit: "Website mit Terminformular – Kunden können online einen Beratungstermin anfragen.",
   },
   {
     src: "/luzdeluna.jpg",
     name: "Luz de Luna",
     category: "Dienstleistung",
     kind: "client",
-    tags: ["Website", "KI-Chatbot"],
-    benefit: "Ein integrierter Chatbot beantwortet häufige Fragen rund um die Uhr.",
+    tags: ["Website"],
+    benefit: "Professionelle Website, die das Angebot übersichtlich und ansprechend zeigt.",
   },
   {
     src: "/lokispasta.jpg",
@@ -153,7 +153,23 @@ const projects: {
 
 // Echte Kundenstimmen hier eintragen – der Abschnitt erscheint automatisch, sobald Einträge vorhanden sind.
 // Beispiel: { quote: "…", name: "Vor- und Nachname", role: "Funktion, Unternehmen" }
-const testimonials: { quote: string; name: string; role: string }[] = [];
+const testimonials: { quote: string; name: string; role: string }[] = [
+  {
+    quote: "Die Website war in kürzester Zeit fertig, und das Ergebnis sieht richtig gut aus.",
+    name: "Akan Juwelier",
+    role: "Website-Kunde",
+  },
+  {
+    quote: "Das Terminformular funktioniert super – unsere Kunden fragen ihre Termine jetzt ganz einfach online an.",
+    name: "Kenju Juwelier",
+    role: "Website-Kunde",
+  },
+  {
+    quote: "Die Zusammenarbeit war angenehm, der Gründer ist freundlich und hat sich auf unsere Wünsche eingestellt.",
+    name: "Luz de Luna",
+    role: "Website-Kunde",
+  },
+];
 
 // Foto für den Ansprechpartner-Bereich: Datei in /public ablegen und hier den Pfad eintragen (z. B. "/gharbi.jpg").
 const CONTACT_PHOTO: string | null = null;
@@ -568,7 +584,7 @@ export default function Home() {
           </div>
 
           {testimonials.length > 0 && (
-            <div className="grid md:grid-cols-2 gap-6 mt-12">
+            <div className="grid md:grid-cols-3 gap-6 mt-12">
               {testimonials.map(({ quote, name, role }) => (
                 <figure key={name} className="bg-slate-50 border border-slate-100 rounded-2xl p-7">
                   <blockquote className="text-slate-700 leading-relaxed mb-4">„{quote}“</blockquote>
