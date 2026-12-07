@@ -51,6 +51,23 @@ export default function Footer() {
               </li>
             ))}
           </ul>
+          <h4 className="text-white font-semibold mt-6 mb-3 text-sm uppercase tracking-wider">Branchen</h4>
+          <ul className="space-y-1 text-sm">
+            {[
+              { href: "/branchen/fahrschulen", label: "Fahrschulen" },
+              { href: "/branchen/handwerker", label: "Handwerker" },
+              { href: "/branchen/gastronomie", label: "Gastronomie" },
+              { href: "/branchen/einzelhandel", label: "Einzelhandel" },
+              { href: "/branchen/friseure", label: "Beauty & Friseure" },
+              { href: "/branchen/berater-dienstleister", label: "Berater & Dienstleister" },
+            ].map(({ href, label }) => (
+              <li key={href}>
+                <Link href={href} className="inline-block py-1 hover:text-white transition-colors">
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
 
         {/* Contact & Legal */}

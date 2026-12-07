@@ -1,4 +1,5 @@
 import { MetadataRoute } from "next";
+import { branchen } from "@/lib/branchen";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://teutopilot.de";
@@ -17,6 +18,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.9,
     },
+    ...branchen.map((b) => ({
+      url: `${base}/branchen/${b.slug}`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
     {
       url: `${base}/contact`,
       lastModified: now,

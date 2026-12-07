@@ -74,31 +74,37 @@ const industries = [
   {
     icon: "car" as IconName,
     name: "Fahrschulen",
+    slug: "fahrschulen",
     desc: "Anmeldungen, Preisfragen und Theorie-Termine automatisch beantworten – auch wenn Sie gerade in der Fahrstunde sitzen.",
   },
   {
     icon: "wrench" as IconName,
     name: "Handwerker",
+    slug: "handwerker",
     desc: "Anfragen vorqualifizieren, Fotos vom Schaden direkt per WhatsApp empfangen und Besichtigungstermine buchen lassen.",
   },
   {
     icon: "utensils" as IconName,
     name: "Gastronomie",
+    slug: "gastronomie",
     desc: "Reservierungen, Öffnungszeiten und Speisekarte – Ihr Bot antwortet sofort, während Ihr Team sich um die Gäste kümmert.",
   },
   {
     icon: "bag" as IconName,
     name: "Einzelhandel",
+    slug: "einzelhandel",
     desc: "Produktberatung, Verfügbarkeit und Terminvereinbarung automatisieren – wie bei unseren Juwelier-Kunden in Bielefeld.",
   },
   {
     icon: "scissors" as IconName,
     name: "Beauty & Friseure",
+    slug: "friseure",
     desc: "Terminbuchung und -erinnerung per WhatsApp – weniger Telefon-Pingpong im Salonalltag.",
   },
   {
     icon: "briefcase" as IconName,
     name: "Berater & Dienstleister",
+    slug: "berater-dienstleister",
     desc: "Erstgespräche vorqualifizieren und terminieren – Ihr Kalender bekommt passende Anfragen statt Zeitfresser.",
   },
 ];
@@ -419,15 +425,17 @@ export default function Home() {
             </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {industries.map(({ icon, name, desc }) => (
-              <div
+            {industries.map(({ icon, name, desc, slug }) => (
+              <Link
                 key={name}
-                className="group bg-slate-50 border border-slate-100 rounded-2xl p-7 hover:bg-white hover:shadow-xl hover:border-blue-100 hover:-translate-y-1 transition-all duration-300"
+                href={`/branchen/${slug}`}
+                className="group block bg-slate-50 border border-slate-100 rounded-2xl p-7 hover:bg-white hover:shadow-xl hover:border-blue-100 hover:-translate-y-1 transition-all duration-300"
               >
                 <div className="w-11 h-11 rounded-xl bg-blue-50 group-hover:bg-blue-700 text-blue-700 group-hover:text-white flex items-center justify-center transition-colors duration-300"><Icon name={icon} className="w-5 h-5" /></div>
                 <h3 className="text-base font-bold text-slate-900 mt-4 mb-2">{name}</h3>
                 <p className="text-slate-500 text-sm leading-relaxed">{desc}</p>
-              </div>
+                <p className="text-blue-700 text-sm font-semibold mt-4">Mehr erfahren →</p>
+              </Link>
             ))}
           </div>
         </div>
