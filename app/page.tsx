@@ -157,17 +157,17 @@ const testimonials: { quote: string; name: string; role: string }[] = [
   {
     quote: "Die Website war in kürzester Zeit fertig, und das Ergebnis sieht richtig gut aus.",
     name: "Akan Juwelier",
-    role: "Website-Kunde",
+    role: "",
   },
   {
     quote: "Das Terminformular funktioniert super – unsere Kunden fragen ihre Termine jetzt ganz einfach online an.",
     name: "Kenju Juwelier",
-    role: "Website-Kunde",
+    role: "",
   },
   {
     quote: "Die Zusammenarbeit war angenehm, der Gründer ist freundlich und hat sich auf unsere Wünsche eingestellt.",
     name: "Luz de Luna",
-    role: "Website-Kunde",
+    role: "",
   },
 ];
 
@@ -590,7 +590,7 @@ export default function Home() {
                   <blockquote className="text-slate-700 leading-relaxed mb-4">„{quote}“</blockquote>
                   <figcaption className="text-sm">
                     <span className="font-semibold text-slate-900">{name}</span>
-                    <span className="text-slate-500"> · {role}</span>
+                    {role && <span className="text-slate-500"> · {role}</span>}
                   </figcaption>
                 </figure>
               ))}
