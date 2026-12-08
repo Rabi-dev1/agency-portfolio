@@ -107,7 +107,7 @@ export default async function BranchePage({
         <div className="max-w-5xl mx-auto">
           <p className="text-blue-700 font-semibold text-sm uppercase tracking-widest mb-3">Typische Kundenfragen</p>
           <h2 className="text-3xl font-extrabold text-slate-900 mb-8">
-            Das beantwortet Ihr Chatbot für {b.name}
+            Welche Fragen übernimmt der Assistent für {b.name}?
           </h2>
           <ul className="grid sm:grid-cols-2 gap-4">
             {b.questions.map((q) => (
@@ -120,7 +120,7 @@ export default async function BranchePage({
             ))}
           </ul>
           <p className="text-slate-500 text-sm mt-5">
-            Beispiele für häufige Fragen – welche Antworten der Bot gibt, legen Sie mit uns fest.
+            Beispiele für häufige Fragen – welche Antworten der Assistent gibt, legen Sie mit uns fest.
           </p>
         </div>
       </section>
@@ -174,6 +174,35 @@ export default async function BranchePage({
         </div>
       </section>
 
+      {b.comparison && (
+        <section className="py-20 px-6 bg-white">
+          <div className="max-w-5xl mx-auto">
+            <h2 className="text-3xl font-extrabold text-slate-900 mb-4">{b.comparison.title}</h2>
+            <p className="text-slate-600 leading-relaxed mb-8 max-w-3xl">{b.comparison.lead}</p>
+            <div className="overflow-x-auto rounded-2xl border border-slate-200">
+              <table className="w-full text-sm text-left">
+                <thead className="bg-slate-50 text-slate-700">
+                  <tr>
+                    <th scope="col" className="px-5 py-3 font-bold"> </th>
+                    <th scope="col" className="px-5 py-3 font-bold text-blue-800">Digitaler Assistent</th>
+                    <th scope="col" className="px-5 py-3 font-bold">Telefon im Büro</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  {b.comparison.rows.map((r) => (
+                    <tr key={r.aspect} className="align-top">
+                      <th scope="row" className="px-5 py-4 font-semibold text-slate-900">{r.aspect}</th>
+                      <td className="px-5 py-4 text-slate-700">{r.assistant}</td>
+                      <td className="px-5 py-4 text-slate-600">{r.phone}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      )}
+
       <section className="py-16 px-6 bg-slate-900 text-center">
         <div className="max-w-2xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-extrabold text-white mb-4">
@@ -181,7 +210,7 @@ export default async function BranchePage({
           </h2>
           <p className="text-slate-300 mb-7">
             In einem kostenlosen 15-Minuten-Gespräch klären wir, welche Anfragen bei Ihnen heute verloren gehen
-            und was ein Chatbot übernehmen kann. Unverbindlich.
+            und was wir Ihnen abnehmen können. Unverbindlich.
           </p>
           <Link
             href="/contact"

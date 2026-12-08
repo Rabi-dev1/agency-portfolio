@@ -12,6 +12,7 @@ export type Branche = {
   questions: string[]; // typische Kundenfragen
   tasks: { title: string; desc: string }[];
   note?: string; // Hinweis zur Abgrenzung
+  comparison?: { title: string; lead: string; rows: { aspect: string; assistant: string; phone: string }[] };
   faq: { q: string; a: string }[];
 };
 
@@ -24,9 +25,9 @@ export const branchen: Branche[] = [
     title: "KI-Chatbot für Fahrschulen in Bielefeld & OWL",
     description:
       "Anmeldungen, Preisfragen und Theorie-Termine automatisch beantworten: KI-Chatbot und WhatsApp-Automatisierung für Fahrschulen in Bielefeld und Ostwestfalen-Lippe.",
-    h1: "KI-Chatbot für Fahrschulen in Bielefeld & OWL",
+    h1: "Weniger Telefon-Stress für Fahrschulen in Bielefeld & OWL",
     intro:
-      "Während Sie in der Fahrstunde sitzen, fragen Interessenten nach Preisen, Klassen und Theorie-Terminen. Ein Chatbot beantwortet diese Standardfragen sofort – auf Ihrer Website und per WhatsApp – und leitet ernsthafte Anmeldungen strukturiert an Sie weiter.",
+      "Während Sie in der Fahrstunde sitzen, fragen Interessenten nach Preisen, Klassen und Theorie-Terminen. Ein digitaler Assistent (Chatbot) beantwortet diese Standardfragen sofort – auf Ihrer Website und per WhatsApp – und leitet ernsthafte Anmeldungen strukturiert an Sie weiter.",
     questions: [
       "Was kostet der Führerschein Klasse B bei Ihnen?",
       "Wann startet der nächste Theoriekurs?",
@@ -40,6 +41,18 @@ export const branchen: Branche[] = [
       { title: "Anmeldungen vorbereiten", desc: "Name, Wunschklasse und Startzeitpunkt werden abgefragt und gebündelt an Sie übergeben." },
       { title: "Termine anbieten", desc: "Auf Wunsch mit Beratungs- oder Probetermin, damit weniger Rückruf-Pingpong entsteht." },
     ],
+    comparison: {
+      title: "Digitaler Assistent oder Telefon im Fahrschulbüro?",
+      lead: "Der Assistent ersetzt nicht das persönliche Gespräch – er nimmt Ihnen die immer gleichen Standardfragen ab, damit Sie Zeit für Fahrschüler und Beratung haben.",
+      rows: [
+        { aspect: "Erreichbarkeit", assistant: "Rund um die Uhr, auch abends und am Wochenende", phone: "Nur zu den Bürozeiten" },
+        { aspect: "Standardfragen (Preise, Klassen, Zeiten)", assistant: "Sofort und immer mit denselben, von Ihnen geprüften Angaben", phone: "Je nachdem, wer gerade Zeit hat" },
+        { aspect: "Mehrere Anfragen gleichzeitig", assistant: "Ja", phone: "Eine nach der anderen" },
+        { aspect: "Anmeldung vorbereiten", assistant: "Name, Wunschklasse und Startzeit werden gesammelt und an Sie übergeben", phone: "Wird im Gespräch notiert" },
+        { aspect: "Persönliche Beratung und Sonderfälle", assistant: "Übergabe an Sie oder Ihr Team", phone: "Direkt im Gespräch – hier bleibt der Mensch unersetzlich" },
+        { aspect: "Aufwand für Sie", assistant: "Einmalige Einrichtung, Angaben bei Änderungen pflegen", phone: "Tägliche Telefonzeit" },
+      ],
+    },
     faq: [
       {
         q: "Kann der Chatbot unsere aktuellen Preise nennen?",
@@ -63,9 +76,9 @@ export const branchen: Branche[] = [
     title: "KI-Chatbot für Handwerker in Bielefeld & OWL",
     description:
       "Anfragen vorqualifizieren, Fotos per WhatsApp empfangen und Besichtigungstermine buchen: KI-Chatbot für Handwerksbetriebe in Bielefeld und Ostwestfalen-Lippe.",
-    h1: "KI-Chatbot für Handwerker in Bielefeld & OWL",
+    h1: "Keine verpassten Anfragen mehr für Handwerker in Bielefeld & OWL",
     intro:
-      "Auf der Baustelle gehen Sie nicht ans Telefon – und verlieren dadurch Anfragen. Ein Chatbot nimmt Anfragen rund um die Uhr entgegen, fragt das Wichtigste ab und schickt Ihnen eine geordnete Zusammenfassung statt vieler verpasster Anrufe.",
+      "Auf der Baustelle gehen Sie nicht ans Telefon – und verlieren dadurch Anfragen. Ein digitaler Assistent (Chatbot) nimmt Anfragen rund um die Uhr entgegen, fragt das Wichtigste ab und schickt Ihnen eine geordnete Zusammenfassung statt vieler verpasster Anrufe.",
     questions: [
       "Können Sie sich meine Heizung / mein Bad / mein Dach ansehen?",
       "Wie schnell können Sie einen Termin anbieten?",
@@ -103,9 +116,9 @@ export const branchen: Branche[] = [
     title: "KI-Chatbot für Gastronomie in Bielefeld & OWL",
     description:
       "Reservierungen, Öffnungszeiten und Speisekarte per Chatbot und WhatsApp: Automatisierung für Restaurants, Cafés und Gastronomie in Bielefeld und Ostwestfalen-Lippe.",
-    h1: "KI-Chatbot für Gastronomie in Bielefeld & OWL",
+    h1: "Mehr Zeit für Ihre Gäste – Gastronomie in Bielefeld & OWL",
     intro:
-      "Im Service-Alltag ist keine Zeit fürs Telefon. Ein Chatbot beantwortet Fragen zu Öffnungszeiten, Speisekarte und Reservierungen sofort und nimmt Reservierungsanfragen auf – damit Ihr Team sich um die Gäste vor Ort kümmern kann.",
+      "Im Service-Alltag ist keine Zeit fürs Telefon. Ein digitaler Assistent (Chatbot) beantwortet Fragen zu Öffnungszeiten, Speisekarte und Reservierungen sofort und nimmt Reservierungsanfragen auf – damit Ihr Team sich um die Gäste vor Ort kümmern kann.",
     questions: [
       "Haben Sie heute Abend noch einen Tisch für vier Personen?",
       "Wann haben Sie geöffnet?",
@@ -143,9 +156,9 @@ export const branchen: Branche[] = [
     title: "KI-Chatbot für den Einzelhandel in Bielefeld & OWL",
     description:
       "Produktfragen, Verfügbarkeit und Terminvereinbarung automatisieren: KI-Chatbot und WhatsApp-Automatisierung für Einzelhändler in Bielefeld und Ostwestfalen-Lippe.",
-    h1: "KI-Chatbot für den Einzelhandel in Bielefeld & OWL",
+    h1: "Weniger Rückfragen, mehr Kunden im Laden – Einzelhandel in Bielefeld & OWL",
     intro:
-      "Kunden fragen vor dem Besuch, ob etwas da ist, was es kostet oder ob sie einen Termin bekommen. Ein Chatbot beantwortet diese Fragen sofort und bringt Interessenten gezielt ins Geschäft – auch außerhalb der Öffnungszeiten.",
+      "Kunden fragen vor dem Besuch, ob etwas da ist, was es kostet oder ob sie einen Termin bekommen. Ein digitaler Assistent (Chatbot) beantwortet diese Fragen sofort und bringt Interessenten gezielt ins Geschäft – auch außerhalb der Öffnungszeiten.",
     questions: [
       "Haben Sie dieses Produkt vorrätig?",
       "Bieten Sie eine Beratung oder einen Termin an?",
@@ -182,9 +195,9 @@ export const branchen: Branche[] = [
     title: "KI-Chatbot für Friseure & Beauty in Bielefeld & OWL",
     description:
       "Terminbuchung und Erinnerungen per WhatsApp: KI-Chatbot für Friseure, Kosmetik- und Beautysalons in Bielefeld und Ostwestfalen-Lippe.",
-    h1: "KI-Chatbot für Friseure & Beauty-Salons in Bielefeld & OWL",
+    h1: "Termine ohne Telefon – für Friseure & Beauty-Salons in Bielefeld & OWL",
     intro:
-      "Mit der Schere in der Hand ans Telefon gehen – das kostet Zeit und Ruhe. Ein Chatbot nimmt Terminwünsche entgegen, beantwortet Fragen zu Leistungen und Preisen und erinnert Kunden per WhatsApp an ihren Termin.",
+      "Mit der Schere in der Hand ans Telefon gehen – das kostet Zeit und Ruhe. Ein digitaler Assistent (Chatbot) nimmt Terminwünsche entgegen, beantwortet Fragen zu Leistungen und Preisen und erinnert Kunden per WhatsApp an ihren Termin.",
     questions: [
       "Haben Sie diese Woche noch einen Termin frei?",
       "Was kostet Färben, Schneiden oder eine Behandlung?",
@@ -221,9 +234,9 @@ export const branchen: Branche[] = [
     title: "KI-Chatbot für Berater & Dienstleister in Bielefeld & OWL",
     description:
       "Erstgespräche vorqualifizieren und Termine vereinbaren: KI-Chatbot für Berater, Coaches und Dienstleister in Bielefeld und Ostwestfalen-Lippe.",
-    h1: "KI-Chatbot für Berater & Dienstleister in Bielefeld & OWL",
+    h1: "Passende Anfragen statt Zeitfresser – für Berater & Dienstleister in Bielefeld & OWL",
     intro:
-      "Nicht jede Anfrage passt zu Ihrem Angebot. Ein Chatbot stellt die wichtigsten Fragen vorab, beantwortet Standardfragen und vereinbart Erstgespräche – damit Ihr Kalender sich mit passenden Anfragen füllt.",
+      "Nicht jede Anfrage passt zu Ihrem Angebot. Ein digitaler Assistent (Chatbot) stellt die wichtigsten Fragen vorab, beantwortet Standardfragen und vereinbart Erstgespräche – damit Ihr Kalender sich mit passenden Anfragen füllt.",
     questions: [
       "Was genau bieten Sie an und für wen?",
       "Was kostet ein Erstgespräch?",

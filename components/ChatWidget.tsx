@@ -14,7 +14,7 @@ const INITIAL_MESSAGE: Message = {
   id: "init",
   role: "assistant",
   content:
-    "Hey! 👋 Ich bin **Pilo**, dein KI-Assistent von Teutopilot.\n\nWie kann ich dir helfen?",
+    "Hey! 👋 Ich bin **Pilo**, der digitale Assistent von Teutopilot (KI-gestützt).\n\nWie kann ich dir helfen?",
 };
 
 const QUICK_REPLIES = [
