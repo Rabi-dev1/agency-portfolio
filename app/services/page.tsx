@@ -38,9 +38,9 @@ const packages = [
   {
     id: "chatbot",
     label: "Paket 2",
-    title: "KI-Chatbot",
-    subtitle: "24/7 automatisch Kunden gewinnen",
-    desc: "Ein intelligenter Bot auf Ihrer Website und/oder in WhatsApp – beantwortet Anfragen, qualifiziert Leads und bucht Termine, ohne dass Sie eingreifen müssen.",
+    title: "Digitaler Assistent (Chatbot)",
+    subtitle: "Weniger Telefon, keine verpassten Anfragen",
+    desc: "Ein digitaler Assistent auf Ihrer Website und/oder in WhatsApp beantwortet die häufigsten Fragen, sammelt Anfragen und nimmt Termine entgegen. Sie behalten die Kontrolle und können jederzeit selbst übernehmen.",
     features: [
       "Integration auf Website + WhatsApp",
       "Automatische FAQ-Beantwortung 24/7",
@@ -63,11 +63,11 @@ const packages = [
     id: "komplett",
     label: "Paket 3",
     title: "Komplett-Paket",
-    subtitle: "Website + KI-Chatbot + WhatsApp",
-    desc: "Alles aus einer Hand: professionelle SEO-Website mit integriertem KI-Chatbot und WhatsApp-Automatisierung. Das beste Preis-Leistungs-Verhältnis für Ihr Unternehmen.",
+    subtitle: "Website + digitaler Assistent + WhatsApp",
+    desc: "Alles aus einer Hand: professionelle SEO-Website mit integriertem digitalem Assistenten und WhatsApp-Anbindung. Das beste Preis-Leistungs-Verhältnis für Ihr Unternehmen.",
     features: [
       "Professionelle SEO-Website",
-      "KI-Chatbot auf Website & WhatsApp",
+      "Digitaler Assistent auf Website & WhatsApp",
       "WhatsApp-Marketing & Automatisierung",
       "Lead-Qualifizierung & Terminbuchung",
       "Persönliche Betreuung & Support",
@@ -154,7 +154,7 @@ export default function ServicesPage() {
             Individuelles Angebot – kein Einheitspaket.
           </p>
           <p className="text-slate-500 text-sm">
-            KI-Chatbot Bielefeld · SEO-Website OWL · WhatsApp-Automatisierung
+            Website · Digitaler Assistent · WhatsApp – für Betriebe in Bielefeld & OWL
           </p>
         </div>
       </section>
@@ -166,7 +166,7 @@ export default function ServicesPage() {
             <p className="text-blue-700 font-semibold text-sm uppercase tracking-widest mb-3">Wählen Sie Ihr Paket</p>
             <h2 className="text-4xl font-extrabold text-slate-900 mb-4">3 Optionen – eine passt zu Ihnen</h2>
             <p className="text-slate-500 text-lg max-w-xl mx-auto">
-              Ob Sie eine neue Website, einen smarten Chatbot oder beides wollen –
+              Ob Sie eine neue Website, einen digitalen Assistenten oder beides wollen –
               wir erstellen Ihnen ein persönliches Angebot.
             </p>
           </div>

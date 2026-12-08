@@ -56,17 +56,17 @@ const steps = [
   {
     num: "1",
     title: "Kostenloses Gespräch",
-    desc: "In 15 Minuten klären wir, wo Ihnen heute Anfragen verloren gehen und was ein Chatbot für Sie übernehmen kann. Unverbindlich und ohne Fachchinesisch.",
+    desc: "In 15 Minuten klären wir, wo Ihnen heute Zeit und Anfragen verloren gehen und was wir Ihnen abnehmen können. Unverbindlich und ohne Fachchinesisch.",
   },
   {
     num: "2",
     title: "Einrichtung in wenigen Tagen",
-    desc: "Wir bauen Ihren Chatbot, trainieren ihn auf Ihre Preise, Leistungen und häufigsten Fragen und verbinden ihn mit Website und WhatsApp.",
+    desc: "Wir richten Ihren digitalen Assistenten mit Ihren Preisen, Leistungen und häufigsten Fragen ein und verbinden ihn mit Website und WhatsApp.",
   },
   {
     num: "3",
-    title: "Ihr Chatbot im Einsatz",
-    desc: "Der Bot beantwortet Anfragen, qualifiziert Interessenten und bucht Termine. Sie erhalten geordnete Anfragen statt verpasster Anrufe.",
+    title: "Mehr Zeit für Ihr Geschäft",
+    desc: "Der Assistent beantwortet Standardfragen und sammelt Anfragen für Sie. Bei allem Weiteren melden Sie sich selbst – geordnet statt verpasster Anrufe.",
   },
 ];
 
@@ -196,8 +196,8 @@ const services = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
       </svg>
     ),
-    title: "KI-Chatbot",
-    desc: "24/7 automatisch Kundenanfragen beantworten, Leads qualifizieren und Termine buchen – auf Website & WhatsApp.",
+    title: "Digitaler Assistent (Chatbot)",
+    desc: "Beantwortet häufige Kundenfragen rund um die Uhr, sammelt Anfragen und nimmt Termine entgegen – auf Website & WhatsApp. Sie übernehmen jederzeit selbst.",
     badge: "Paket 2",
     highlight: false,
   },
@@ -208,7 +208,7 @@ const services = [
       </svg>
     ),
     title: "Komplett-Paket",
-    desc: "Website + KI-Chatbot + WhatsApp-Marketing – alles aus einer Hand. Das beste Preis-Leistungs-Verhältnis.",
+    desc: "Website + digitaler Assistent + WhatsApp – alles aus einer Hand, damit Sie Zeit sparen und keine Anfrage verpassen.",
     badge: "Empfohlen",
     highlight: true,
   },
@@ -268,16 +268,17 @@ export default function Home() {
           <div>
             <div className="inline-flex items-center gap-2 bg-blue-700/30 text-blue-300 text-xs font-semibold px-4 py-1.5 rounded-full mb-6 border border-blue-700/40 animate-fade-up">
               <span className="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse" />
-              Bielefeld & OWL · KI-Automatisierung · WhatsApp
+              Bielefeld & OWL · Websites · Digitale Assistenten · WhatsApp
             </div>
             <h1 className="text-4xl sm:text-[2.6rem] lg:text-5xl xl:text-[3.25rem] font-extrabold leading-[1.12] tracking-tight mb-6 animate-fade-up-delay-1">
               Kundenanfragen sofort beantworten –{" "}
               <span className="text-blue-400">auch nach Feierabend</span>
             </h1>
             <p className="text-slate-300 text-lg leading-8 mb-9 max-w-xl animate-fade-up-delay-2">
-              Ihr KI-Chatbot beantwortet Fragen, qualifiziert Interessenten und bucht
-              Termine – auf Ihrer Website und per WhatsApp, rund um die Uhr. Für
-              Unternehmen in <strong className="text-white">Bielefeld & OWL</strong>.
+              Wir nehmen Ihnen die immer gleichen Fragen ab: Ein digitaler Assistent
+              beantwortet Preise, Zeiten und Termine – auf Ihrer Website und per WhatsApp.
+              Sie behalten die Kontrolle und übernehmen jederzeit selbst. Für
+              Betriebe in <strong className="text-white">Bielefeld & OWL</strong>.
             </p>
             <div className="flex flex-wrap gap-3 sm:gap-4 animate-fade-up-delay-3">
               <Link
@@ -383,9 +384,9 @@ export default function Home() {
           </div>
           <div className="mt-10 bg-blue-50 border border-blue-100 rounded-2xl p-8 text-center">
             <p className="text-slate-700 text-lg leading-relaxed max-w-2xl mx-auto">
-              <strong className="text-blue-800">Die Lösung:</strong> Ein KI-Chatbot, der Ihre
-              Kunden sofort bedient – freundlich, kompetent und in Ihrem Namen.
-              Sie kümmern sich um Ihr Geschäft, der Bot um die Anfragen.
+              <strong className="text-blue-800">Die Lösung:</strong> Ein digitaler Assistent, der die
+              Standardfragen Ihrer Kunden sofort beantwortet – freundlich und in Ihrem Namen.
+              Sie sparen Zeit, behalten die Kontrolle und kümmern sich um das, was wirklich Ihre Arbeit ist.
             </p>
           </div>
         </div>
@@ -441,7 +442,7 @@ export default function Home() {
               Gemacht für lokale Unternehmen wie Ihres
             </h2>
             <p className="text-slate-500 text-lg max-w-xl mx-auto">
-              Überall, wo Kunden Fragen stellen und Termine brauchen, arbeitet Ihr Chatbot – hier besonders stark:
+              Überall, wo Kunden Fragen stellen und Termine brauchen, sparen wir Ihnen Zeit – hier besonders:
             </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -729,7 +730,7 @@ export default function Home() {
           </h2>
           <p className="text-slate-400 text-lg mb-10 max-w-lg mx-auto">
             In einem kostenlosen 15-Minuten-Gespräch klären wir, wo Ihnen heute
-            Anfragen verloren gehen und was ein KI-Chatbot für Sie übernehmen kann.
+            Zeit und Anfragen verloren gehen und was wir Ihnen abnehmen können.
             Unverbindlich und ehrlich.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
