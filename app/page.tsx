@@ -176,7 +176,7 @@ const testimonials: { quote: string; name: string; role: string }[] = [
 ];
 
 // Foto für den Ansprechpartner-Bereich: Datei in /public ablegen und hier den Pfad eintragen (z. B. "/gharbi.jpg").
-const CONTACT_PHOTO: string | null = null;
+const CONTACT_PHOTO: string | null = "/gharbi.jpg";
 
 const services = [
   {
@@ -470,9 +470,9 @@ export default function Home() {
                 <Image
                   src={CONTACT_PHOTO}
                   alt="Gharbi Mshko, Inhaber von Teutopilot"
-                  width={112}
-                  height={112}
-                  className="w-28 h-28 rounded-full object-cover mx-auto mb-5"
+                  width={480}
+                  height={600}
+                  className="w-full max-w-[260px] aspect-[4/5] rounded-2xl object-cover object-top mx-auto mb-5"
                 />
               ) : (
                 <div
@@ -514,6 +514,9 @@ export default function Home() {
               laufenden Betreuung haben Sie einen festen Ansprechpartner, der Ihre Region und Ihre
               Branche kennt.
             </p>
+            <Link href="/ueber-mich" className="inline-block mb-7 -mt-3 text-blue-700 font-semibold text-sm hover:underline">
+              Mehr über mich →
+            </Link>
             <ul className="space-y-5">
               {[
                 { icon: "chat" as IconName, title: "Direkter Draht", desc: "Antworten per WhatsApp oder E-Mail – ohne Ticket-System und ohne Warteschleife." },

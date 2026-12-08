@@ -91,6 +91,9 @@ export default function Footer() {
           </div>
           <ul className="space-y-2 text-sm">
             <li>
+              <Link href="/ueber-mich" className="inline-block py-1 hover:text-white transition-colors">Über mich</Link>
+            </li>
+            <li>
               <Link href="/impressum" className="inline-block py-1 hover:text-white transition-colors">Impressum</Link>
             </li>
             <li>
