@@ -93,6 +93,18 @@ export const branchen: Branche[] = [
       { title: "Besichtigungstermine vereinbaren", desc: "Der Bot schlägt Zeitfenster vor, Sie bestätigen oder passen an." },
     ],
     note: "Für echte Notfälle bleibt der direkte Anruf der richtige Weg – der Chatbot weist auf Ihre Notfallnummer hin.",
+    comparison: {
+      title: "Digitaler Assistent oder Anrufbeantworter und Rückruf?",
+      lead: "Der Assistent ersetzt nicht Ihre Fachberatung vor Ort – er sorgt dafür, dass Anfragen nicht verloren gehen, solange Sie auf der Baustelle sind.",
+      rows: [
+        { aspect: "Erreichbarkeit", assistant: "Rund um die Uhr, auch während Sie auf der Baustelle sind", phone: "Nur wenn Sie abnehmen oder zurückrufen" },
+        { aspect: "Erste Angaben zur Anfrage", assistant: "Gewerk, Ort, Dringlichkeit und Fotos werden vorab gesammelt", phone: "Müssen im Rückruf erst erfragt werden" },
+        { aspect: "Fotos vom Schaden", assistant: "Per WhatsApp direkt mitgeschickt", phone: "Oft erst nach dem Rückruf" },
+        { aspect: "Mehrere Anfragen gleichzeitig", assistant: "Ja, alle werden aufgenommen", phone: "Verpasste Anrufe, die später zurückgerufen werden müssen" },
+        { aspect: "Notfälle", assistant: "Verweis auf Ihre Notfallnummer – hier bleibt der direkte Anruf wichtig", phone: "Direkt im Gespräch" },
+        { aspect: "Aufwand für Sie", assistant: "Einmalige Einrichtung, Angaben bei Änderungen pflegen", phone: "Zeit für Rückrufe nach Feierabend" },
+      ],
+    },
     faq: [
       {
         q: "Kann der Bot Preise für Aufträge nennen?",
@@ -133,6 +145,18 @@ export const branchen: Branche[] = [
       { title: "Gruppen- und Eventanfragen bündeln", desc: "Anfragen für Feiern landen geordnet bei Ihnen statt verstreut in Nachrichten." },
     ],
     note: "Verbindliche Auskünfte zu Allergenen gibt weiterhin Ihr Personal – der Chatbot verweist dafür auf Sie.",
+    comparison: {
+      title: "Digitaler Assistent oder Telefon im Service?",
+      lead: "Der Assistent ersetzt nicht die Gastfreundschaft Ihres Teams – er nimmt Ihnen die Fragen ab, die sonst den Service unterbrechen.",
+      rows: [
+        { aspect: "Erreichbarkeit", assistant: "Rund um die Uhr, auch außerhalb der Öffnungszeiten", phone: "Nur wenn jemand Zeit hat, ans Telefon zu gehen" },
+        { aspect: "Öffnungszeiten, Speisekarte, Anfahrt", assistant: "Sofort, immer mit aktuellen Angaben", phone: "Wird im Stress oft kurz oder unvollständig beantwortet" },
+        { aspect: "Reservierungsanfragen", assistant: "Datum, Uhrzeit und Personenzahl werden aufgenommen", phone: "Werden am Telefon notiert, wenn der Service es zulässt" },
+        { aspect: "Mehrere Anfragen gleichzeitig", assistant: "Ja", phone: "Eine nach der anderen" },
+        { aspect: "Allergene und besondere Wünsche", assistant: "Verweis an Ihr Personal – hier bleibt der Mensch zuständig", phone: "Direkt im Gespräch" },
+        { aspect: "Aufwand für Sie", assistant: "Einmalige Einrichtung, Speisekarte bei Änderungen pflegen", phone: "Telefonzeit im laufenden Betrieb" },
+      ],
+    },
     faq: [
       {
         q: "Bucht der Bot Tische verbindlich?",
@@ -172,6 +196,18 @@ export const branchen: Branche[] = [
       { title: "Beratungstermine vereinbaren", desc: "Interessenten buchen einen Termin statt ungeplant im Laden zu stehen." },
       { title: "Anfragen außerhalb der Öffnungszeiten", desc: "Nachrichten am Abend oder Wochenende werden aufgenommen und am nächsten Tag von Ihnen bearbeitet." },
     ],
+    comparison: {
+      title: "Digitaler Assistent oder Telefon im Laden?",
+      lead: "Der Assistent ersetzt nicht die persönliche Beratung im Geschäft – er beantwortet vorab die Fragen, mit denen Kunden sonst anrufen.",
+      rows: [
+        { aspect: "Erreichbarkeit", assistant: "Rund um die Uhr, auch an Feiertagen", phone: "Nur zu den Öffnungszeiten" },
+        { aspect: "Öffnungszeiten, Angebot, Anfahrt", assistant: "Sofort und immer gleich", phone: "Unterbricht die Beratung im Laden" },
+        { aspect: "Terminanfragen für Beratung", assistant: "Werden aufgenommen und an Sie übergeben", phone: "Werden am Telefon vereinbart, wenn jemand Zeit hat" },
+        { aspect: "Mehrere Anfragen gleichzeitig", assistant: "Ja", phone: "Eine nach der anderen" },
+        { aspect: "Beratung, Beurteilung, Verkauf", assistant: "Übergabe an Sie – hier bleibt der Mensch unersetzlich", phone: "Direkt im Gespräch" },
+        { aspect: "Aufwand für Sie", assistant: "Einmalige Einrichtung, Angaben bei Änderungen pflegen", phone: "Telefonzeit neben dem Verkauf" },
+      ],
+    },
     faq: [
       {
         q: "Kann der Bot Lagerbestände abfragen?",
@@ -211,6 +247,18 @@ export const branchen: Branche[] = [
       { title: "Erinnerungen versenden", desc: "Kunden werden vor dem Termin per WhatsApp erinnert, das kann Ausfälle reduzieren." },
       { title: "Preisliste und Leistungen erklären", desc: "Kunden sehen sofort, was angeboten wird und was es ungefähr kostet." },
     ],
+    comparison: {
+      title: "Digitaler Assistent oder Telefon im Salon?",
+      lead: "Der Assistent ersetzt nicht Ihre Beratung auf dem Stuhl – er nimmt Ihnen die Terminanfragen ab, während Sie die Schere in der Hand haben.",
+      rows: [
+        { aspect: "Erreichbarkeit", assistant: "Rund um die Uhr, auch am Abend", phone: "Nur wenn Sie gerade nicht am Kunden sind" },
+        { aspect: "Fragen zu Leistungen, Preisen und Dauer", assistant: "Sofort, mit Ihren Angaben", phone: "Unterbricht die Behandlung" },
+        { aspect: "Terminwünsche", assistant: "Werden aufgenommen, Sie bestätigen oder passen an", phone: "Werden am Telefon notiert" },
+        { aspect: "Erinnerungen an Termine", assistant: "Auf Wunsch per WhatsApp", phone: "Manuell oder gar nicht" },
+        { aspect: "Beratung zu Haarwunsch und Behandlung", assistant: "Übergabe an Sie – hier bleibt der Mensch unersetzlich", phone: "Direkt im Gespräch" },
+        { aspect: "Aufwand für Sie", assistant: "Einmalige Einrichtung, Preise bei Änderungen pflegen", phone: "Telefonzeit zwischen den Kunden" },
+      ],
+    },
     faq: [
       {
         q: "Kann der Bot direkt in meinen Kalender buchen?",
@@ -250,6 +298,18 @@ export const branchen: Branche[] = [
       { title: "Erstgespräche terminieren", desc: "Interessenten bekommen Terminvorschläge und eine Bestätigung." },
       { title: "Standardfragen entlasten", desc: "Ablauf, Preise und Leistungen werden einheitlich und jederzeit erklärt." },
     ],
+    comparison: {
+      title: "Digitaler Assistent oder Kontaktformular und Telefon?",
+      lead: "Der Assistent ersetzt nicht Ihr Erstgespräch – er sorgt dafür, dass dort vor allem passende Anfragen ankommen.",
+      rows: [
+        { aspect: "Erreichbarkeit", assistant: "Rund um die Uhr", phone: "Nur zu Ihren Bürozeiten" },
+        { aspect: "Standardfragen zu Angebot und Ablauf", assistant: "Sofort und immer gleich", phone: "Müssen Sie wiederholt selbst beantworten" },
+        { aspect: "Vorqualifizierung", assistant: "Wichtige Fragen werden vorab gestellt", phone: "Zeigt sich erst im Erstgespräch" },
+        { aspect: "Terminvereinbarung", assistant: "Der Assistent schlägt Erstgespräche vor, Sie bestätigen", phone: "Rückfragen per E-Mail oder Telefon" },
+        { aspect: "Individuelle Beratung und Vertrauen", assistant: "Übergabe an Sie – hier zählt der persönliche Kontakt", phone: "Direkt im Gespräch" },
+        { aspect: "Aufwand für Sie", assistant: "Einmalige Einrichtung, Angaben bei Änderungen pflegen", phone: "Zeit für Rückfragen und Vorklärung" },
+      ],
+    },
     faq: [
       {
         q: "Wie erkennt der Bot, ob eine Anfrage passt?",
